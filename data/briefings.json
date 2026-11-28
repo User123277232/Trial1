@@ -1,6 +1,21 @@
 {
   "briefings": [
     {
+      "date": "2026-11-28",
+      "generatedAt": "2026-11-28T18:25:07.373263Z",
+      "storyIds": [
+        "4996e9b8972a3f82f2",
+        "d4649ac8587f01e788",
+        "47f01a52e1c244f131",
+        "1d8698284e925b981a",
+        "c981d3cd57154b150c",
+        "0a7a14299d88260dab",
+        "40a80ae993ee0e66f2",
+        "d1b059f227aa78a38e"
+      ],
+      "editorialNote": "Automatically ranked by recency, topic signals and source coverage. This is not an AI-verified editorial selection."
+    },
+    {
       "date": "2026-11-27",
       "generatedAt": "2026-11-27T18:52:09.894803Z",
       "storyIds": [
