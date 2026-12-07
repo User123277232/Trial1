@@ -1,7 +1,469 @@
 {
-  "updatedAt": "2026-12-07T01:28:51.508545Z",
-  "attemptedAt": "2026-12-07T01:28:51.508545Z",
+  "updatedAt": "2026-12-07T10:29:12.893799Z",
+  "attemptedAt": "2026-12-07T10:29:12.893799Z",
   "stories": [
+    {
+      "id": "2b2bf2909260ad5f63",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "description": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T10:27:14Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.99
+    },
+    {
+      "id": "44ede389047b3b457a",
+      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+      "description": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+      "category": "Companies",
+      "published": "2026-12-07T10:25:36Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.98
+    },
+    {
+      "id": "b73ca6d51b0028d22f",
+      "title": "Russia wants to ‘destroy’ Britain’s financial markets, Ukrainian president warns ahead of meeting with Burnham – UK politics live",
+      "description": "Volodymyr Zelenskyy in London for International Crimea Platform’s annual parliamentary summit Andy Burnham has described the UK’s trade with Switzerland as already “truly impressive” as the two countries’ leaders signed…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+      "category": "World",
+      "published": "2026-12-07T10:18:07Z",
+      "related": [],
+      "related_count": 1,
+      "score": 37.94
+    },
+    {
+      "id": "05dd9a3c05311859a2",
+      "title": "UK housing market ‘subdued’ despite first monthly rise since June – business live",
+      "description": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month The new 23-hour trading window for US stocks is proving painful for Nvidia. Shares in the chipmakin…",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+      "category": "Markets",
+      "published": "2026-12-07T10:13:34Z",
+      "related": [],
+      "related_count": 1,
+      "score": 34.91
+    },
+    {
+      "id": "4a2acfcce1b5f9e701",
+      "title": "Eisenkot government would be a chance for US to ‘readjust’ relationship with Israel, says Schumer – live",
+      "description": "Incoming US Senate majority leader says Netanyahu has ‘hurt Israel’ as Knesset confidence vote on Eisenkot government looms Katz accuses Eisenkot of rushing government announcement to prevent new Israel-US attack on Iran…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+      "category": "World",
+      "published": "2026-12-07T10:09:46Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.89
+    },
+    {
+      "id": "db00d2b49276f6a982",
+      "title": "Bomb disposal team called after suspicious package sent to Oxfordshire barracks",
+      "description": "Incident in Didcot comes after explosive devices were posted and a pipe bomb-type device exploded in Northern Ireland Bomb disposal experts were deployed and residents evacuated after a suspicious package was sent to a m…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
+      "category": "World",
+      "published": "2026-12-07T10:01:37Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.85
+    },
+    {
+      "id": "d4b0691a0b02107473",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "description": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T09:34:52Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.7
+    },
+    {
+      "id": "6759e61e62c8285f18",
+      "title": "Distilleries say tax rises forcing them to change how they work",
+      "description": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+      "category": "Markets",
+      "published": "2026-12-07T09:30:42Z",
+      "related": [],
+      "related_count": 1,
+      "score": 34.67
+    },
+    {
+      "id": "633ba904073f056f00",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T09:27:38Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.66
+    },
+    {
+      "id": "ae049b8a637aebdec5",
+      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "description": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T09:15:47Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.59
+    },
+    {
+      "id": "45651e14767b6424d2",
+      "title": "Three ways to spend less this December",
+      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "category": "Markets",
+      "published": "2026-12-07T09:11:39Z",
+      "related": [],
+      "related_count": 1,
+      "score": 34.57
+    },
+    {
+      "id": "9fbeaa5f1d98d1414b",
+      "title": "Warning ticket prices will rise if more budget airlines collapse",
+      "description": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T09:09:20Z",
+      "related": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "title": "Warning ticket prices will rise if more budget airlines collapse"
+        }
+      ],
+      "related_count": 2,
+      "score": 40.56
+    },
+    {
+      "id": "f479a32d4fda36dac6",
+      "title": "Spring-like warmth sweeps across central and eastern US",
+      "description": "Temperatures approach 30C in southern states, while El Niño helps fuel one of the most active Pacific hurricane seasons on record Unseasonably warm weather across much of the central and eastern US has pushed temperature…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino",
+      "category": "World",
+      "published": "2026-12-07T09:04:34Z",
+      "related": [],
+      "related_count": 1,
+      "score": 37.53
+    },
+    {
+      "id": "534cba1beb7980b137",
+      "title": "Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies",
+      "description": "New data finds record 122 people died in prisons in 2025-26, surpassing last year’s number by 30% Get our breaking news email , free app or daily news podcast The number of people dying in prisons across Australia has re…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
+      "category": "World",
+      "published": "2026-12-07T09:00:19Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.51
+    },
+    {
+      "id": "0c4f11360a57d432a9",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "description": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T08:37:10Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.38
+    },
+    {
+      "id": "3b86b802b7f88ab1ed",
+      "title": "UK house prices rise but market remains subdued, says Lloyds",
+      "description": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027 Business live – latest updates The UK housing market returned to growth in November, after four conse…",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+      "category": "Markets",
+      "published": "2026-12-07T08:10:28Z",
+      "related": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+          "title": "UK house prices rise but market remains subdued, says Lloyds"
+        }
+      ],
+      "related_count": 2,
+      "score": 37.23
+    },
+    {
+      "id": "2851df0ea09e4f5751",
+      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+      "description": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to p…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+      "category": "World",
+      "published": "2026-12-07T08:02:43Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.19
+    },
+    {
+      "id": "11d913be0bacd52f93",
+      "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
+      "description": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
+      "category": "World",
+      "published": "2026-12-07T08:01:07Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.18
+    },
+    {
+      "id": "eddc6f3789c62a804d",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "description": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T07:41:57Z",
+      "related": [],
+      "related_count": 1,
+      "score": 37.07
+    },
+    {
+      "id": "062abb533932f2063c",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T07:39:15Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.06
+    },
+    {
+      "id": "6a66671df2076a9f6f",
+      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
+      "description": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+      "category": "World",
+      "published": "2026-12-07T07:20:56Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.95
+    },
+    {
+      "id": "62d42848d70ab5daeb",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "description": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T07:11:13Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.9
+    },
+    {
+      "id": "16c618d6ec381fa0fc",
+      "title": "I was stranded in Paris so Booking.com offered a ‘cosy’ alternative … in Italy",
+      "description": "I had booked a city centre flat for eight nights as I was modelling during fashion week I am a model and for Paris fashion week I used Booking.com to book a city centre apartment for eight nights. I did not receive check…",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/money/2026/dec/07/i-was-stranded-in-paris-so-bookingcom-offered-a-cosy-alternative-in-italy",
+      "category": "Markets",
+      "published": "2026-12-07T07:00:18Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.84
+    },
+    {
+      "id": "4a20b4d315adb1a0c9",
+      "title": "A monumental day: couples to get the chance to marry at Stonehenge",
+      "description": "English Heritage to offer four couples opportunity to have their wedding within the circle from spring next year For thousands of years, people have gathered at Stonehenge to mark the longest and shortest days of the yea…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings",
+      "category": "World",
+      "published": "2026-12-07T06:53:57Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.8
+    },
+    {
+      "id": "acc82cb3e726047873",
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "description": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "category": "World",
+      "published": "2026-12-07T06:47:44Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.77
+    },
+    {
+      "id": "2c6d8401cfbdaade96",
+      "title": "I save £10k a year in childcare by crossing the border",
+      "description": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+      "category": "Markets",
+      "published": "2026-12-07T06:19:22Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.61
+    },
+    {
+      "id": "aca1e4754065bad480",
+      "title": "Wilson government pledges law change after death of woman and unborn child in Melbourne car crash",
+      "description": "Coalition promises to recognise deaths of unborn children after fatal crash involving Sayera Zaki on Friday Booth-by-booth results map: where the election was won and lost Full Victorian election results: live votes trac…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jess-wilson-pledge-unborn-children-killed-melbourne-car-crash-pregnant-woman-ntwnfb",
+      "category": "World",
+      "published": "2026-12-07T06:05:10Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.53
+    },
+    {
+      "id": "41b3dc575d4a253baf",
+      "title": "Row over Hillsborough law amendment breaks out as bill enters final stages",
+      "description": "Barrister who helped draft bill criticises last-minute amendment tabled when legislation is ‘almost over the line’ Comment: Public servants who lie must feel the full weight of the law. Parliamentarians can’t exempt them…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/politics/2026/dec/07/row-hillsborough-law-amendment-lords-bill-final-stages",
+      "category": "World",
+      "published": "2026-12-07T06:00:20Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.51
+    },
+    {
+      "id": "88d0f4ca0a11fc1caa",
+      "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
+      "description": "Worn during the pivotal battle of Marengo in 1800, the iconic blade is being auctioned for only the second time The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his ve…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
+      "category": "World",
+      "published": "2026-12-07T06:00:19Z",
+      "related": [],
+      "related_count": 1,
+      "score": 32.51
+    },
+    {
+      "id": "6d3997652fa93e5661",
+      "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
+      "description": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hard The Christmas tradition of diving into a box of Quality Street or Celebrations costs as mu…",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+      "category": "Markets",
+      "published": "2026-12-07T06:00:17Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.51
+    },
+    {
+      "id": "ba460bd4e82d0bf369",
+      "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+      "description": "Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms AI-generated music with millions of plays is being streamed unlabelled across major platforms, according t…",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+      "category": "Markets",
+      "published": "2026-12-07T06:00:17Z",
+      "related": [],
+      "related_count": 1,
+      "score": 33.51
+    },
+    {
+      "id": "bd32fb0317789ab76c",
+      "title": "North Korea calls on its citizens to crowdfund warship construction",
+      "description": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships…",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "category": "World",
+      "published": "2026-12-07T05:58:28Z",
+      "related": [],
+      "related_count": 1,
+      "score": 36.5
+    },
+    {
+      "id": "f7b4420803a8a24f22",
+      "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+      "description": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the e…",
+      "source": "The Guardian Business",
+      "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+      "category": "World",
+      "published": "2026-12-07T05:00:16Z",
+      "related": [],
+      "related_count": 1,
+      "score": 36.17
+    },
+    {
+      "id": "91852512098385f767",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "description": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "category": "Markets",
+      "published": "2026-12-07T04:25:00Z",
+      "related": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia"
+        }
+      ],
+      "related_count": 2,
+      "score": 35.98
+    },
+    {
+      "id": "b9af7319be6fd91fbe",
+      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+      "description": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "category": "Technology",
+      "published": "2026-12-07T03:54:38Z",
+      "related": [],
+      "related_count": 1,
+      "score": 31.81
+    },
+    {
+      "id": "9639ccad126d6cb5e8",
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "description": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "category": "Companies",
+      "published": "2026-12-07T02:20:00Z",
+      "related": [],
+      "related_count": 1,
+      "score": 30.28
+    },
+    {
+      "id": "5ef1d0a91cae535b6e",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "description": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "category": "World",
+      "published": "2026-12-07T01:20:04Z",
+      "related": [],
+      "related_count": 1,
+      "score": 34.95
+    },
     {
       "id": "0f578ab5307339cc6a",
       "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
@@ -12,7 +474,7 @@
       "published": "2026-12-07T01:05:11Z",
       "related": [],
       "related_count": 1,
-      "score": 33.87
+      "score": 30.87
     },
     {
       "id": "1b58534489bb9fe9be",
@@ -24,19 +486,7 @@
       "published": "2026-12-07T00:52:54Z",
       "related": [],
       "related_count": 1,
-      "score": 33.8
-    },
-    {
-      "id": "2851df0ea09e4f5751",
-      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-      "description": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to p…",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
-      "category": "World",
-      "published": "2026-12-07T00:47:03Z",
-      "related": [],
-      "related_count": 1,
-      "score": 33.77
+      "score": 30.8
     },
     {
       "id": "70e657d47ee4308d2f",
@@ -48,49 +498,25 @@
       "published": "2026-12-07T00:45:21Z",
       "related": [],
       "related_count": 1,
-      "score": 33.76
+      "score": 30.76
     },
     {
       "id": "6321eae4e1885d1900",
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
       "category": "Markets",
       "published": "2026-12-07T00:28:13Z",
-      "related": [],
-      "related_count": 1,
-      "score": 34.66
-    },
-    {
-      "id": "9fbeaa5f1d98d1414b",
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-      "description": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "category": "Markets",
-      "published": "2026-12-07T00:05:38Z",
       "related": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-          "title": "Will more budget airlines go bankrupt and ticket prices go up?"
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+          "title": "India wants to be a chip powerhouse. What's standing in its way?"
         }
       ],
       "related_count": 2,
-      "score": 37.54
-    },
-    {
-      "id": "45651e14767b6424d2",
-      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
-      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-      "category": "Markets",
-      "published": "2026-12-07T00:05:33Z",
-      "related": [],
-      "related_count": 1,
-      "score": 34.54
+      "score": 34.66
     },
     {
       "id": "4fd4a802ad756d97be",
@@ -102,7 +528,7 @@
       "published": "2026-12-07T00:01:08Z",
       "related": [],
       "related_count": 1,
-      "score": 34.51
+      "score": 31.51
     },
     {
       "id": "350eba033add20fae5",
@@ -114,7 +540,7 @@
       "published": "2026-12-06T23:53:31Z",
       "related": [],
       "related_count": 1,
-      "score": 33.47
+      "score": 30.47
     },
     {
       "id": "400a5a011169352091",
@@ -126,7 +552,7 @@
       "published": "2026-12-06T23:44:08Z",
       "related": [],
       "related_count": 1,
-      "score": 33.42
+      "score": 30.42
     },
     {
       "id": "15b6682312798bb152",
@@ -138,7 +564,7 @@
       "published": "2026-12-06T23:24:58Z",
       "related": [],
       "related_count": 1,
-      "score": 33.31
+      "score": 30.31
     },
     {
       "id": "e7c08e64bdbb61caf3",
@@ -150,7 +576,7 @@
       "published": "2026-12-06T23:12:36Z",
       "related": [],
       "related_count": 1,
-      "score": 33.24
+      "score": 30.24
     },
     {
       "id": "7a3c539712c590846c",
@@ -162,7 +588,7 @@
       "published": "2026-12-06T23:04:10Z",
       "related": [],
       "related_count": 1,
-      "score": 33.2
+      "score": 30.19
     },
     {
       "id": "16ef26f0446b1fab34",
@@ -174,7 +600,7 @@
       "published": "2026-12-06T22:57:41Z",
       "related": [],
       "related_count": 1,
-      "score": 33.16
+      "score": 30.16
     },
     {
       "id": "05cfd8fc1b915d90af",
@@ -186,19 +612,7 @@
       "published": "2026-12-06T22:51:59Z",
       "related": [],
       "related_count": 1,
-      "score": 33.13
-    },
-    {
-      "id": "d4b0691a0b02107473",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-06T22:43:46Z",
-      "related": [],
-      "related_count": 1,
-      "score": 33.08
+      "score": 30.13
     },
     {
       "id": "712aa1cdbf0bcccadc",
@@ -210,7 +624,7 @@
       "published": "2026-12-06T22:30:06Z",
       "related": [],
       "related_count": 1,
-      "score": 33.01
+      "score": 30.0
     },
     {
       "id": "2f2c71bf01d9a38a5d",
@@ -222,7 +636,7 @@
       "published": "2026-12-06T22:00:09Z",
       "related": [],
       "related_count": 1,
-      "score": 32.84
+      "score": 29.84
     },
     {
       "id": "2d0f983b442a2ccfb2",
@@ -232,15 +646,9 @@
       "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
       "category": "World",
       "published": "2026-12-06T22:00:07Z",
-      "related": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
-          "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns"
-        }
-      ],
-      "related_count": 2,
-      "score": 39.84
+      "related": [],
+      "related_count": 1,
+      "score": 33.84
     },
     {
       "id": "342ccf246521df5d6d",
@@ -252,7 +660,7 @@
       "published": "2026-12-06T22:00:06Z",
       "related": [],
       "related_count": 1,
-      "score": 32.84
+      "score": 29.84
     },
     {
       "id": "c760f78bbe58affa82",
@@ -264,7 +672,7 @@
       "published": "2026-12-06T21:51:43Z",
       "related": [],
       "related_count": 1,
-      "score": 32.79
+      "score": 29.79
     },
     {
       "id": "64f1c761331acd1828",
@@ -276,7 +684,7 @@
       "published": "2026-12-06T21:27:27Z",
       "related": [],
       "related_count": 1,
-      "score": 32.66
+      "score": 29.66
     },
     {
       "id": "43c64e15601fbd0a07",
@@ -288,7 +696,7 @@
       "published": "2026-12-06T20:23:06Z",
       "related": [],
       "related_count": 1,
-      "score": 32.3
+      "score": 29.3
     },
     {
       "id": "06aa1e82020dae79e0",
@@ -300,7 +708,7 @@
       "published": "2026-12-06T20:20:17Z",
       "related": [],
       "related_count": 1,
-      "score": 32.29
+      "score": 29.28
     },
     {
       "id": "dbffa7f09be89c6a87",
@@ -312,7 +720,7 @@
       "published": "2026-12-06T20:00:04Z",
       "related": [],
       "related_count": 1,
-      "score": 32.17
+      "score": 29.17
     },
     {
       "id": "7e0ca9ebed7bdd3d7f",
@@ -324,7 +732,7 @@
       "published": "2026-12-06T19:42:03Z",
       "related": [],
       "related_count": 1,
-      "score": 32.07
+      "score": 29.07
     },
     {
       "id": "989748ac52eff3ba72",
@@ -336,7 +744,7 @@
       "published": "2026-12-06T19:10:44Z",
       "related": [],
       "related_count": 1,
-      "score": 31.9
+      "score": 28.9
     },
     {
       "id": "246d8d150f40a6eeaa",
@@ -348,7 +756,7 @@
       "published": "2026-12-06T18:53:33Z",
       "related": [],
       "related_count": 1,
-      "score": 31.8
+      "score": 28.8
     },
     {
       "id": "06838569242144c1a8",
@@ -360,7 +768,7 @@
       "published": "2026-12-06T18:46:09Z",
       "related": [],
       "related_count": 1,
-      "score": 32.76
+      "score": 29.76
     },
     {
       "id": "3e3ff05dbec0079124",
@@ -372,7 +780,7 @@
       "published": "2026-12-06T18:36:15Z",
       "related": [],
       "related_count": 1,
-      "score": 31.71
+      "score": 28.71
     },
     {
       "id": "ca537fcc9780a82f71",
@@ -382,15 +790,9 @@
       "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
       "category": "Markets",
       "published": "2026-12-06T18:10:24Z",
-      "related": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
-          "title": "Burnham to make decision on BBC funding within days, sources say"
-        }
-      ],
-      "related_count": 2,
-      "score": 35.56
+      "related": [],
+      "related_count": 1,
+      "score": 29.56
     },
     {
       "id": "5d283c9fdbcabaf121",
@@ -402,7 +804,7 @@
       "published": "2026-12-06T18:02:44Z",
       "related": [],
       "related_count": 1,
-      "score": 31.52
+      "score": 28.52
     },
     {
       "id": "5750b6f8ed02860ade",
@@ -414,7 +816,7 @@
       "published": "2026-12-06T17:25:00Z",
       "related": [],
       "related_count": 1,
-      "score": 32.31
+      "score": 29.31
     },
     {
       "id": "5fa7ebac3b2d149d18",
@@ -426,7 +828,7 @@
       "published": "2026-12-06T17:18:09Z",
       "related": [],
       "related_count": 1,
-      "score": 31.27
+      "score": 28.27
     },
     {
       "id": "5067b9598d918df422",
@@ -438,7 +840,7 @@
       "published": "2026-12-06T17:18:08Z",
       "related": [],
       "related_count": 1,
-      "score": 31.27
+      "score": 28.27
     },
     {
       "id": "62533ec88266656f0b",
@@ -450,19 +852,7 @@
       "published": "2026-12-06T16:45:42Z",
       "related": [],
       "related_count": 1,
-      "score": 31.09
-    },
-    {
-      "id": "633ba904073f056f00",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-06T16:45:33Z",
-      "related": [],
-      "related_count": 1,
-      "score": 31.09
+      "score": 28.09
     },
     {
       "id": "29e5cc1efcac166854",
@@ -474,7 +864,7 @@
       "published": "2026-12-06T16:30:01Z",
       "related": [],
       "related_count": 1,
-      "score": 32.01
+      "score": 29.0
     },
     {
       "id": "afe4187f39ef1ed81d",
@@ -486,7 +876,7 @@
       "published": "2026-12-06T15:49:18Z",
       "related": [],
       "related_count": 1,
-      "score": 31.78
+      "score": 28.78
     },
     {
       "id": "b350d65fc39c484005",
@@ -498,7 +888,7 @@
       "published": "2026-12-06T15:40:50Z",
       "related": [],
       "related_count": 1,
-      "score": 30.73
+      "score": 27.73
     },
     {
       "id": "99cb7e97926192e236",
@@ -510,7 +900,7 @@
       "published": "2026-12-06T15:34:04Z",
       "related": [],
       "related_count": 1,
-      "score": 30.7
+      "score": 27.69
     },
     {
       "id": "2540d0ec366a9d98e8",
@@ -522,7 +912,7 @@
       "published": "2026-12-06T15:11:06Z",
       "related": [],
       "related_count": 1,
-      "score": 30.57
+      "score": 27.57
     },
     {
       "id": "bde27c178c4490403d",
@@ -534,7 +924,7 @@
       "published": "2026-12-06T15:06:45Z",
       "related": [],
       "related_count": 1,
-      "score": 31.54
+      "score": 28.54
     },
     {
       "id": "c9e19d7216d02b3c10",
@@ -546,7 +936,7 @@
       "published": "2026-12-06T14:46:02Z",
       "related": [],
       "related_count": 1,
-      "score": 30.43
+      "score": 27.43
     },
     {
       "id": "4417ef3b560557c581",
@@ -558,7 +948,7 @@
       "published": "2026-12-06T14:43:37Z",
       "related": [],
       "related_count": 1,
-      "score": 34.42
+      "score": 31.41
     },
     {
       "id": "6418a3c64bb0a2186e",
@@ -570,7 +960,7 @@
       "published": "2026-12-06T14:39:33Z",
       "related": [],
       "related_count": 1,
-      "score": 31.39
+      "score": 28.39
     },
     {
       "id": "f5e0de30bcdd984732",
@@ -582,7 +972,7 @@
       "published": "2026-12-06T14:19:33Z",
       "related": [],
       "related_count": 1,
-      "score": 31.28
+      "score": 28.28
     },
     {
       "id": "4b64fcc89ec6611e77",
@@ -594,7 +984,7 @@
       "published": "2026-12-06T14:08:35Z",
       "related": [],
       "related_count": 1,
-      "score": 34.22
+      "score": 31.22
     },
     {
       "id": "19a19f14cbd4a1148c",
@@ -606,7 +996,7 @@
       "published": "2026-12-06T14:01:00Z",
       "related": [],
       "related_count": 1,
-      "score": 31.18
+      "score": 28.18
     },
     {
       "id": "4eb59e31b4a4cc0c1d",
@@ -618,7 +1008,7 @@
       "published": "2026-12-06T14:00:59Z",
       "related": [],
       "related_count": 1,
-      "score": 31.18
+      "score": 28.18
     },
     {
       "id": "a4bd02d64b21f25710",
@@ -630,7 +1020,7 @@
       "published": "2026-12-06T14:00:59Z",
       "related": [],
       "related_count": 1,
-      "score": 30.18
+      "score": 27.18
     },
     {
       "id": "1d57e9b7e88743df10",
@@ -642,7 +1032,7 @@
       "published": "2026-12-06T14:00:58Z",
       "related": [],
       "related_count": 1,
-      "score": 30.18
+      "score": 27.18
     },
     {
       "id": "e0791c6027ff016d0b",
@@ -654,7 +1044,7 @@
       "published": "2026-12-06T14:00:58Z",
       "related": [],
       "related_count": 1,
-      "score": 30.18
+      "score": 27.18
     },
     {
       "id": "4eb69801e6f18b1af3",
@@ -666,7 +1056,7 @@
       "published": "2026-12-06T13:30:06Z",
       "related": [],
       "related_count": 1,
-      "score": 30.01
+      "score": 27.0
     },
     {
       "id": "424828cf14c5e2c881",
@@ -678,7 +1068,7 @@
       "published": "2026-12-06T13:24:41Z",
       "related": [],
       "related_count": 1,
-      "score": 29.98
+      "score": 26.97
     },
     {
       "id": "005c9c1661fb89f923",
@@ -690,7 +1080,7 @@
       "published": "2026-12-06T13:22:16Z",
       "related": [],
       "related_count": 1,
-      "score": 29.96
+      "score": 26.96
     },
     {
       "id": "5e0544c0dce6cab978",
@@ -702,7 +1092,7 @@
       "published": "2026-12-06T13:19:47Z",
       "related": [],
       "related_count": 1,
-      "score": 29.95
+      "score": 26.95
     },
     {
       "id": "d11afd1f2a97b9e71d",
@@ -714,7 +1104,7 @@
       "published": "2026-12-06T13:04:25Z",
       "related": [],
       "related_count": 1,
-      "score": 29.86
+      "score": 26.86
     },
     {
       "id": "e91285dfd53d1ff76e",
@@ -726,7 +1116,7 @@
       "published": "2026-12-06T13:00:57Z",
       "related": [],
       "related_count": 1,
-      "score": 29.84
+      "score": 26.84
     },
     {
       "id": "f60310f45a4b3d8dc1",
@@ -738,7 +1128,7 @@
       "published": "2026-12-06T13:00:55Z",
       "related": [],
       "related_count": 1,
-      "score": 30.84
+      "score": 27.84
     },
     {
       "id": "e48bb50d1fda54315b",
@@ -750,7 +1140,7 @@
       "published": "2026-12-06T12:58:27Z",
       "related": [],
       "related_count": 1,
-      "score": 30.83
+      "score": 27.83
     },
     {
       "id": "f75ea309b208cc8f44",
@@ -762,7 +1152,7 @@
       "published": "2026-12-06T12:17:02Z",
       "related": [],
       "related_count": 1,
-      "score": 29.6
+      "score": 26.6
     },
     {
       "id": "539e2739d8efe7a5e6",
@@ -774,7 +1164,7 @@
       "published": "2026-12-06T12:09:52Z",
       "related": [],
       "related_count": 1,
-      "score": 29.56
+      "score": 26.56
     },
     {
       "id": "26cfd99b7232843e49",
@@ -786,7 +1176,7 @@
       "published": "2026-12-06T11:10:30Z",
       "related": [],
       "related_count": 1,
-      "score": 33.23
+      "score": 30.23
     },
     {
       "id": "c7389fcbfd803b0edc",
@@ -798,7 +1188,7 @@
       "published": "2026-12-06T11:04:08Z",
       "related": [],
       "related_count": 1,
-      "score": 30.2
+      "score": 27.19
     },
     {
       "id": "f5f90b147cda56352b",
@@ -810,7 +1200,7 @@
       "published": "2026-12-06T10:51:18Z",
       "related": [],
       "related_count": 1,
-      "score": 29.12
+      "score": 26.12
     },
     {
       "id": "c6d396f73575d80a25",
@@ -822,7 +1212,7 @@
       "published": "2026-12-06T10:50:32Z",
       "related": [],
       "related_count": 1,
-      "score": 29.12
+      "score": 26.12
     },
     {
       "id": "d2634dcf2de9857389",
@@ -834,7 +1224,7 @@
       "published": "2026-12-06T10:48:06Z",
       "related": [],
       "related_count": 1,
-      "score": 30.11
+      "score": 27.1
     },
     {
       "id": "ab1965b464aba0d26c",
@@ -846,7 +1236,7 @@
       "published": "2026-12-06T10:24:14Z",
       "related": [],
       "related_count": 1,
-      "score": 28.97
+      "score": 25.97
     },
     {
       "id": "871e70bfad6785fd4b",
@@ -858,19 +1248,19 @@
       "published": "2026-12-06T10:00:53Z",
       "related": [],
       "related_count": 1,
-      "score": 28.84
+      "score": 25.84
     },
     {
       "id": "14c80af60ec5679959",
       "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-      "description": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Forme…",
+      "description": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast For…",
       "source": "The Guardian World",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
       "category": "World",
       "published": "2026-12-06T09:43:22Z",
       "related": [],
       "related_count": 1,
-      "score": 28.75
+      "score": 25.75
     },
     {
       "id": "1576d90b8533311309",
@@ -882,7 +1272,7 @@
       "published": "2026-12-06T09:00:50Z",
       "related": [],
       "related_count": 1,
-      "score": 28.51
+      "score": 25.51
     },
     {
       "id": "327c4a8207dc21fcce",
@@ -894,7 +1284,7 @@
       "published": "2026-12-06T08:58:29Z",
       "related": [],
       "related_count": 1,
-      "score": 28.5
+      "score": 25.5
     },
     {
       "id": "a3ab1f4a5b1c4b6956",
@@ -906,7 +1296,7 @@
       "published": "2026-12-06T08:26:16Z",
       "related": [],
       "related_count": 1,
-      "score": 29.32
+      "score": 26.32
     },
     {
       "id": "050f97e2464e19bb84",
@@ -924,7 +1314,7 @@
         }
       ],
       "related_count": 2,
-      "score": 31.18
+      "score": 28.18
     },
     {
       "id": "009813cfc05d82ee08",
@@ -936,7 +1326,7 @@
       "published": "2026-12-06T08:00:50Z",
       "related": [],
       "related_count": 1,
-      "score": 28.18
+      "score": 25.18
     },
     {
       "id": "46894fa37713e45009",
@@ -948,7 +1338,7 @@
       "published": "2026-12-06T07:30:21Z",
       "related": [],
       "related_count": 1,
-      "score": 29.01
+      "score": 26.01
     },
     {
       "id": "b6dc758fae4fc8b36f",
@@ -960,7 +1350,7 @@
       "published": "2026-12-06T07:27:39Z",
       "related": [],
       "related_count": 1,
-      "score": 27.99
+      "score": 24.99
     },
     {
       "id": "996e8439d5ecf28827",
@@ -972,7 +1362,7 @@
       "published": "2026-12-06T07:00:49Z",
       "related": [],
       "related_count": 1,
-      "score": 27.84
+      "score": 24.84
     },
     {
       "id": "344b3da65175a8f131",
@@ -984,7 +1374,7 @@
       "published": "2026-12-06T06:33:20Z",
       "related": [],
       "related_count": 1,
-      "score": 27.69
+      "score": 24.69
     },
     {
       "id": "a7f671e5c9255448d0",
@@ -996,7 +1386,7 @@
       "published": "2026-12-06T06:00:48Z",
       "related": [],
       "related_count": 1,
-      "score": 28.51
+      "score": 25.51
     },
     {
       "id": "97ef9ba1dc5546c84f",
@@ -1008,7 +1398,7 @@
       "published": "2026-12-06T06:00:48Z",
       "related": [],
       "related_count": 1,
-      "score": 28.51
+      "score": 25.51
     },
     {
       "id": "587e463c7abd44c411",
@@ -1020,7 +1410,7 @@
       "published": "2026-12-06T06:00:48Z",
       "related": [],
       "related_count": 1,
-      "score": 26.51
+      "score": 23.51
     },
     {
       "id": "d53c81abab19ec3905",
@@ -1032,7 +1422,7 @@
       "published": "2026-12-06T06:00:46Z",
       "related": [],
       "related_count": 1,
-      "score": 35.51
+      "score": 32.51
     },
     {
       "id": "ca28ea58f8c32a9fe1",
@@ -1044,7 +1434,7 @@
       "published": "2026-12-06T06:00:01Z",
       "related": [],
       "related_count": 1,
-      "score": 27.51
+      "score": 24.5
     },
     {
       "id": "4acbf3e7620377a7cb",
@@ -1056,7 +1446,7 @@
       "published": "2026-12-06T06:00:01Z",
       "related": [],
       "related_count": 1,
-      "score": 27.51
+      "score": 24.5
     },
     {
       "id": "baaa34223c255f303b",
@@ -1068,7 +1458,7 @@
       "published": "2026-12-06T05:15:15Z",
       "related": [],
       "related_count": 1,
-      "score": 27.26
+      "score": 24.26
     },
     {
       "id": "fe56c342ca63e314ed",
@@ -1080,7 +1470,7 @@
       "published": "2026-12-06T05:00:46Z",
       "related": [],
       "related_count": 1,
-      "score": 28.18
+      "score": 25.18
     },
     {
       "id": "9c2a6415d15232ced5",
@@ -1092,7 +1482,7 @@
       "published": "2026-12-06T03:26:31Z",
       "related": [],
       "related_count": 1,
-      "score": 26.65
+      "score": 23.65
     },
     {
       "id": "e0e48eb918e77b0c4d",
@@ -1104,7 +1494,7 @@
       "published": "2026-12-06T03:21:21Z",
       "related": [],
       "related_count": 1,
-      "score": 26.62
+      "score": 23.62
     },
     {
       "id": "62068d4412c617033c",
@@ -1116,7 +1506,7 @@
       "published": "2026-12-06T02:39:16Z",
       "related": [],
       "related_count": 1,
-      "score": 26.39
+      "score": 23.39
     },
     {
       "id": "7504e2cae3a0ee7f7b",
@@ -1128,7 +1518,7 @@
       "published": "2026-12-06T01:39:25Z",
       "related": [],
       "related_count": 1,
-      "score": 28.06
+      "score": 25.06
     },
     {
       "id": "3ef678b6e6350712e5",
@@ -1138,15 +1528,9 @@
       "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "category": "Markets",
       "published": "2026-12-06T01:04:36Z",
-      "related": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming"
-        }
-      ],
-      "related_count": 2,
-      "score": 29.87
+      "related": [],
+      "related_count": 1,
+      "score": 23.86
     },
     {
       "id": "89416f9f0ded8ffb97",
@@ -1158,7 +1542,7 @@
       "published": "2026-12-06T00:57:49Z",
       "related": [],
       "related_count": 1,
-      "score": 26.83
+      "score": 23.83
     },
     {
       "id": "a14d40134e1ae4c40a",
@@ -1170,7 +1554,7 @@
       "published": "2026-12-06T00:43:28Z",
       "related": [],
       "related_count": 1,
-      "score": 26.75
+      "score": 23.75
     },
     {
       "id": "596990b601d87db7e1",
@@ -1182,7 +1566,7 @@
       "published": "2026-12-06T00:28:18Z",
       "related": [],
       "related_count": 1,
-      "score": 25.66
+      "score": 22.66
     },
     {
       "id": "0243b510d99fd592e8",
@@ -1194,7 +1578,7 @@
       "published": "2026-12-06T00:04:01Z",
       "related": [],
       "related_count": 1,
-      "score": 25.53
+      "score": 22.53
     },
     {
       "id": "22c96fabcb9fcb7199",
@@ -1206,7 +1590,7 @@
       "published": "2026-12-05T23:02:49Z",
       "related": [],
       "related_count": 1,
-      "score": 25.19
+      "score": 22.19
     },
     {
       "id": "3a9c1de177876d8373",
@@ -1218,7 +1602,7 @@
       "published": "2026-12-05T22:59:01Z",
       "related": [],
       "related_count": 1,
-      "score": 25.17
+      "score": 22.17
     },
     {
       "id": "f7df9f15c6ab62e682",
@@ -1230,7 +1614,7 @@
       "published": "2026-12-05T22:36:01Z",
       "related": [],
       "related_count": 1,
-      "score": 25.04
+      "score": 22.04
     },
     {
       "id": "b5c186948899a59fb2",
@@ -1242,7 +1626,7 @@
       "published": "2026-12-05T22:01:49Z",
       "related": [],
       "related_count": 1,
-      "score": 24.85
+      "score": 21.85
     },
     {
       "id": "a781d4777f8d8b6f87",
@@ -1254,7 +1638,7 @@
       "published": "2026-12-05T21:48:29Z",
       "related": [],
       "related_count": 1,
-      "score": 24.78
+      "score": 21.77
     },
     {
       "id": "56b79979c494453dd1",
@@ -1266,7 +1650,7 @@
       "published": "2026-12-05T21:18:36Z",
       "related": [],
       "related_count": 1,
-      "score": 25.61
+      "score": 22.61
     },
     {
       "id": "5327797dc9865722da",
@@ -1278,7 +1662,7 @@
       "published": "2026-12-05T20:46:13Z",
       "related": [],
       "related_count": 1,
-      "score": 24.43
+      "score": 21.43
     },
     {
       "id": "573b4f1a2acd28a574",
@@ -1290,7 +1674,7 @@
       "published": "2026-12-05T20:16:36Z",
       "related": [],
       "related_count": 1,
-      "score": 24.27
+      "score": 21.26
     },
     {
       "id": "d9a18a43158605c271",
@@ -1302,7 +1686,7 @@
       "published": "2026-12-05T19:32:56Z",
       "related": [],
       "related_count": 1,
-      "score": 24.02
+      "score": 21.02
     },
     {
       "id": "9d052dbe2bda9b5d35",
@@ -1312,8 +1696,14 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
       "category": "Technology",
       "published": "2026-12-05T19:15:21Z",
-      "related": [],
-      "related_count": 1,
+      "related": [
+        {
+          "source": "The Guardian Business",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+          "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"
+        }
+      ],
+      "related_count": 2,
       "score": 23.92
     },
     {
@@ -1326,7 +1716,7 @@
       "published": "2026-12-05T19:09:49Z",
       "related": [],
       "related_count": 1,
-      "score": 23.89
+      "score": 20.89
     },
     {
       "id": "0fcc138c715b82e1a5",
@@ -1338,7 +1728,7 @@
       "published": "2026-12-05T19:04:15Z",
       "related": [],
       "related_count": 1,
-      "score": 23.86
+      "score": 20.86
     },
     {
       "id": "35ac73241d55064245",
@@ -1350,7 +1740,7 @@
       "published": "2026-12-05T19:00:35Z",
       "related": [],
       "related_count": 1,
-      "score": 23.84
+      "score": 20.84
     },
     {
       "id": "df10e7902653549c91",
@@ -1362,7 +1752,7 @@
       "published": "2026-12-05T19:00:33Z",
       "related": [],
       "related_count": 1,
-      "score": 23.84
+      "score": 20.84
     },
     {
       "id": "e50aa942641ec9344d",
@@ -1374,7 +1764,7 @@
       "published": "2026-12-05T18:58:52Z",
       "related": [],
       "related_count": 1,
-      "score": 23.83
+      "score": 20.83
     },
     {
       "id": "e8cba9099378f3651e",
@@ -1386,7 +1776,7 @@
       "published": "2026-12-05T18:55:01Z",
       "related": [],
       "related_count": 1,
-      "score": 23.81
+      "score": 20.81
     },
     {
       "id": "1e1e2faf47e0ea95d4",
@@ -1398,7 +1788,7 @@
       "published": "2026-12-05T17:00:31Z",
       "related": [],
       "related_count": 1,
-      "score": 24.18
+      "score": 21.17
     },
     {
       "id": "9daf1e24008b7916bb",
@@ -1410,7 +1800,7 @@
       "published": "2026-12-05T16:59:38Z",
       "related": [],
       "related_count": 1,
-      "score": 23.17
+      "score": 20.17
     },
     {
       "id": "d1eb8e7cf21e2e5748",
@@ -1422,7 +1812,7 @@
       "published": "2026-12-05T16:49:57Z",
       "related": [],
       "related_count": 1,
-      "score": 23.12
+      "score": 20.12
     },
     {
       "id": "6ad4bc8e6ae460c82e",
@@ -1440,7 +1830,7 @@
         }
       ],
       "related_count": 2,
-      "score": 25.97
+      "score": 22.97
     },
     {
       "id": "2b22a592da02e7b6aa",
@@ -1452,7 +1842,7 @@
       "published": "2026-12-05T15:56:01Z",
       "related": [],
       "related_count": 1,
-      "score": 22.82
+      "score": 19.82
     },
     {
       "id": "1a686cf8bfe54bf425",
@@ -1464,7 +1854,7 @@
       "published": "2026-12-05T15:55:50Z",
       "related": [],
       "related_count": 1,
-      "score": 22.82
+      "score": 19.81
     },
     {
       "id": "71c13dd191c3146e52",
@@ -1476,7 +1866,7 @@
       "published": "2026-12-05T15:23:35Z",
       "related": [],
       "related_count": 1,
-      "score": 22.64
+      "score": 19.64
     },
     {
       "id": "d23f7d11763f007b78",
@@ -1488,7 +1878,7 @@
       "published": "2026-12-05T15:20:27Z",
       "related": [],
       "related_count": 1,
-      "score": 22.62
+      "score": 19.62
     },
     {
       "id": "3b71117df0bfe075ca",
@@ -1500,7 +1890,7 @@
       "published": "2026-12-05T14:07:48Z",
       "related": [],
       "related_count": 1,
-      "score": 22.22
+      "score": 19.21
     },
     {
       "id": "827669bb07a93d73c3",
@@ -1512,7 +1902,7 @@
       "published": "2026-12-05T14:00:01Z",
       "related": [],
       "related_count": 1,
-      "score": 22.17
+      "score": 19.17
     },
     {
       "id": "214e773f0c9d246253",
@@ -1524,7 +1914,7 @@
       "published": "2026-12-05T13:52:30Z",
       "related": [],
       "related_count": 1,
-      "score": 21.13
+      "score": 18.13
     },
     {
       "id": "d929c61854d33a8d32",
@@ -1536,7 +1926,7 @@
       "published": "2026-12-05T13:49:14Z",
       "related": [],
       "related_count": 1,
-      "score": 26.11
+      "score": 23.11
     },
     {
       "id": "de98f3fbc17d3d7be2",
@@ -1548,7 +1938,7 @@
       "published": "2026-12-05T13:01:34Z",
       "related": [],
       "related_count": 1,
-      "score": 21.85
+      "score": 18.85
     },
     {
       "id": "b9fc495667ebceb75a",
@@ -1560,7 +1950,7 @@
       "published": "2026-12-05T12:52:49Z",
       "related": [],
       "related_count": 1,
-      "score": 21.8
+      "score": 18.8
     },
     {
       "id": "c57bcac4b4fe0ff899",
@@ -1572,7 +1962,7 @@
       "published": "2026-12-05T12:20:06Z",
       "related": [],
       "related_count": 1,
-      "score": 22.62
+      "score": 19.62
     },
     {
       "id": "3e3d1a2d71a5039c84",
@@ -1584,7 +1974,7 @@
       "published": "2026-12-05T12:07:15Z",
       "related": [],
       "related_count": 1,
-      "score": 21.55
+      "score": 18.54
     },
     {
       "id": "11fae52cccac4a268b",
@@ -1596,7 +1986,7 @@
       "published": "2026-12-05T12:00:26Z",
       "related": [],
       "related_count": 1,
-      "score": 22.51
+      "score": 19.51
     },
     {
       "id": "1d7f6d8b8ba21c5a6e",
@@ -1608,7 +1998,7 @@
       "published": "2026-12-05T12:00:26Z",
       "related": [],
       "related_count": 1,
-      "score": 25.51
+      "score": 22.51
     },
     {
       "id": "28a8485e7cef0ae90e",
@@ -1620,7 +2010,7 @@
       "published": "2026-12-05T12:00:25Z",
       "related": [],
       "related_count": 1,
-      "score": 21.51
+      "score": 18.51
     },
     {
       "id": "46344971e5912a77b1",
@@ -1632,7 +2022,7 @@
       "published": "2026-12-05T12:00:01Z",
       "related": [],
       "related_count": 1,
-      "score": 21.51
+      "score": 18.5
     },
     {
       "id": "2b4420f247188cd19d",
@@ -1650,7 +2040,7 @@
         }
       ],
       "related_count": 2,
-      "score": 28.18
+      "score": 25.17
     },
     {
       "id": "a67ab93404f2603973",
@@ -1668,7 +2058,7 @@
         }
       ],
       "related_count": 2,
-      "score": 28.17
+      "score": 25.17
     },
     {
       "id": "f8f9681301bc306b54",
@@ -1680,7 +2070,7 @@
       "published": "2026-12-05T10:04:08Z",
       "related": [],
       "related_count": 1,
-      "score": 20.86
+      "score": 17.86
     },
     {
       "id": "83b3f18f0f24a67960",
@@ -1692,7 +2082,7 @@
       "published": "2026-12-05T10:00:24Z",
       "related": [],
       "related_count": 1,
-      "score": 21.84
+      "score": 18.84
     },
     {
       "id": "a451cc879fbf20abec",
@@ -1704,7 +2094,7 @@
       "published": "2026-12-05T10:00:24Z",
       "related": [],
       "related_count": 1,
-      "score": 20.84
+      "score": 17.84
     },
     {
       "id": "27cbe18f547b8cbba9",
@@ -1716,7 +2106,7 @@
       "published": "2026-12-05T10:00:23Z",
       "related": [],
       "related_count": 1,
-      "score": 20.84
+      "score": 17.84
     },
     {
       "id": "0c43f628ed651e52db",
@@ -1728,7 +2118,7 @@
       "published": "2026-12-05T08:54:40Z",
       "related": [],
       "related_count": 1,
-      "score": 20.48
+      "score": 17.47
     },
     {
       "id": "2f40d76c934b5631e4",
@@ -1740,7 +2130,7 @@
       "published": "2026-12-05T08:00:21Z",
       "related": [],
       "related_count": 1,
-      "score": 21.17
+      "score": 18.17
     },
     {
       "id": "190ce7c83e9b84ab42",
@@ -1752,7 +2142,7 @@
       "published": "2026-12-05T08:00:21Z",
       "related": [],
       "related_count": 1,
-      "score": 20.17
+      "score": 17.17
     },
     {
       "id": "1ce4f8cec12c400dca",
@@ -1764,7 +2154,7 @@
       "published": "2026-12-05T07:16:33Z",
       "related": [],
       "related_count": 1,
-      "score": 20.93
+      "score": 17.93
     },
     {
       "id": "613c4a9ac350916253",
@@ -1776,7 +2166,7 @@
       "published": "2026-12-05T07:00:20Z",
       "related": [],
       "related_count": 1,
-      "score": 20.84
+      "score": 17.84
     },
     {
       "id": "4a32e19a0e5822a561",
@@ -1788,7 +2178,7 @@
       "published": "2026-12-05T07:00:19Z",
       "related": [],
       "related_count": 1,
-      "score": 19.84
+      "score": 16.84
     },
     {
       "id": "b8948fc22763d99318",
@@ -1800,7 +2190,7 @@
       "published": "2026-12-05T06:56:25Z",
       "related": [],
       "related_count": 1,
-      "score": 19.82
+      "score": 16.82
     },
     {
       "id": "9cc5b825fd00ca80d6",
@@ -1812,7 +2202,7 @@
       "published": "2026-12-05T06:33:58Z",
       "related": [],
       "related_count": 1,
-      "score": 19.7
+      "score": 16.69
     },
     {
       "id": "9a8e1c295d0aceb97d",
@@ -1824,7 +2214,7 @@
       "published": "2026-12-05T06:05:38Z",
       "related": [],
       "related_count": 1,
-      "score": 19.54
+      "score": 16.54
     },
     {
       "id": "8c25b4de515ded93e8",
@@ -1836,19 +2226,7 @@
       "published": "2026-12-05T06:02:51Z",
       "related": [],
       "related_count": 1,
-      "score": 19.52
-    },
-    {
-      "id": "acc82cb3e726047873",
-      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-      "description": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-      "category": "World",
-      "published": "2026-12-05T06:00:01Z",
-      "related": [],
-      "related_count": 1,
-      "score": 19.51
+      "score": 16.52
     },
     {
       "id": "a66cc272c0e41ae74b",
@@ -1860,7 +2238,7 @@
       "published": "2026-12-05T05:00:16Z",
       "related": [],
       "related_count": 1,
-      "score": 19.17
+      "score": 16.17
     },
     {
       "id": "d19152494402dd4107",
@@ -1872,7 +2250,7 @@
       "published": "2026-12-05T04:46:18Z",
       "related": [],
       "related_count": 1,
-      "score": 19.1
+      "score": 16.09
     },
     {
       "id": "abda34a23cff9f3c58",
@@ -1884,7 +2262,7 @@
       "published": "2026-12-05T04:23:36Z",
       "related": [],
       "related_count": 1,
-      "score": 18.97
+      "score": 15.97
     },
     {
       "id": "477960e90d266879a4",
@@ -1896,7 +2274,7 @@
       "published": "2026-12-05T03:48:08Z",
       "related": [],
       "related_count": 1,
-      "score": 18.77
+      "score": 15.77
     },
     {
       "id": "a699cd9901d87615d3",
@@ -1914,7 +2292,7 @@
         }
       ],
       "related_count": 2,
-      "score": 21.75
+      "score": 18.75
     },
     {
       "id": "ea5e42e45ef35586c3",
@@ -1926,7 +2304,7 @@
       "published": "2026-12-05T03:01:07Z",
       "related": [],
       "related_count": 1,
-      "score": 18.51
+      "score": 15.51
     },
     {
       "id": "d7ffe1986045a593a4",
@@ -1938,7 +2316,7 @@
       "published": "2026-12-05T02:37:29Z",
       "related": [],
       "related_count": 1,
-      "score": 22.38
+      "score": 19.38
     },
     {
       "id": "517df70b0d16f6912b",
@@ -1950,7 +2328,7 @@
       "published": "2026-12-05T02:34:15Z",
       "related": [],
       "related_count": 1,
-      "score": 17.36
+      "score": 14.36
     },
     {
       "id": "afad6d9a9cfb7cd41e",
@@ -1962,7 +2340,7 @@
       "published": "2026-12-05T02:32:25Z",
       "related": [],
       "related_count": 1,
-      "score": 18.35
+      "score": 15.35
     },
     {
       "id": "c3d0d386ec6f5f7b30",
@@ -1974,7 +2352,7 @@
       "published": "2026-12-05T02:08:26Z",
       "related": [],
       "related_count": 1,
-      "score": 19.22
+      "score": 16.22
     },
     {
       "id": "0b20acaafa451eed22",
@@ -1986,7 +2364,7 @@
       "published": "2026-12-05T02:04:44Z",
       "related": [],
       "related_count": 1,
-      "score": 18.2
+      "score": 15.2
     },
     {
       "id": "a3c982efe841a5d1c8",
@@ -1998,7 +2376,7 @@
       "published": "2026-12-05T01:45:52Z",
       "related": [],
       "related_count": 1,
-      "score": 18.09
+      "score": 15.09
     },
     {
       "id": "0ad7dfb421d0386951",
@@ -2010,7 +2388,7 @@
       "published": "2026-12-05T01:42:21Z",
       "related": [],
       "related_count": 1,
-      "score": 18.07
+      "score": 15.07
     },
     {
       "id": "5eb47c180fb73910f1",
@@ -2022,7 +2400,7 @@
       "published": "2026-12-05T01:37:51Z",
       "related": [],
       "related_count": 1,
-      "score": 19.05
+      "score": 16.05
     },
     {
       "id": "d54b5f43e9af512a43",
@@ -2034,7 +2412,7 @@
       "published": "2026-12-05T01:35:10Z",
       "related": [],
       "related_count": 1,
-      "score": 19.04
+      "score": 16.03
     },
     {
       "id": "4ac4eea586259bdb45",
@@ -2046,7 +2424,7 @@
       "published": "2026-12-05T01:32:28Z",
       "related": [],
       "related_count": 1,
-      "score": 22.02
+      "score": 19.02
     },
     {
       "id": "8c582ac47b88c1a923",
@@ -2058,7 +2436,7 @@
       "published": "2026-12-05T01:32:05Z",
       "related": [],
       "related_count": 1,
-      "score": 18.02
+      "score": 15.02
     },
     {
       "id": "afaa18bf4bcc8f87f3",
@@ -2070,7 +2448,7 @@
       "published": "2026-12-05T00:11:33Z",
       "related": [],
       "related_count": 1,
-      "score": 17.57
+      "score": 14.57
     },
     {
       "id": "31025444f74fe15658",
@@ -2082,7 +2460,7 @@
       "published": "2026-12-05T00:11:21Z",
       "related": [],
       "related_count": 1,
-      "score": 17.57
+      "score": 14.57
     },
     {
       "id": "15d0599578e07c3af7",
@@ -2094,7 +2472,7 @@
       "published": "2026-12-05T00:09:30Z",
       "related": [],
       "related_count": 1,
-      "score": 17.56
+      "score": 14.56
     },
     {
       "id": "fd2d5493531146cb33",
@@ -2106,7 +2484,7 @@
       "published": "2026-12-04T23:51:28Z",
       "related": [],
       "related_count": 1,
-      "score": 16.46
+      "score": 13.46
     },
     {
       "id": "cb645b782c8eed767c",
@@ -2118,7 +2496,7 @@
       "published": "2026-12-04T23:38:44Z",
       "related": [],
       "related_count": 1,
-      "score": 18.39
+      "score": 15.39
     },
     {
       "id": "cdf7815e14150d2f4f",
@@ -2130,7 +2508,7 @@
       "published": "2026-12-04T23:00:13Z",
       "related": [],
       "related_count": 1,
-      "score": 17.17
+      "score": 14.17
     },
     {
       "id": "f6a5e4ba3b3e4c8372",
@@ -2142,7 +2520,7 @@
       "published": "2026-12-04T22:51:45Z",
       "related": [],
       "related_count": 1,
-      "score": 17.13
+      "score": 14.13
     },
     {
       "id": "858afc4f90e4827e6b",
@@ -2154,7 +2532,7 @@
       "published": "2026-12-04T22:49:55Z",
       "related": [],
       "related_count": 1,
-      "score": 17.12
+      "score": 14.12
     },
     {
       "id": "ebfd7ada26fa3066a0",
@@ -2166,7 +2544,7 @@
       "published": "2026-12-04T22:13:48Z",
       "related": [],
       "related_count": 1,
-      "score": 16.92
+      "score": 13.91
     },
     {
       "id": "8ad83e00b1faea232c",
@@ -2178,7 +2556,7 @@
       "published": "2026-12-04T22:04:37Z",
       "related": [],
       "related_count": 1,
-      "score": 15.87
+      "score": 12.86
     },
     {
       "id": "0cd287168b5e5fb07f",
@@ -2190,7 +2568,7 @@
       "published": "2026-12-04T22:03:36Z",
       "related": [],
       "related_count": 1,
-      "score": 16.86
+      "score": 13.86
     },
     {
       "id": "9c5cf2e2224679b442",
@@ -2202,7 +2580,7 @@
       "published": "2026-12-04T21:32:30Z",
       "related": [],
       "related_count": 1,
-      "score": 20.69
+      "score": 17.68
     },
     {
       "id": "9012b3e7528d4c4001",
@@ -2214,7 +2592,7 @@
       "published": "2026-12-04T21:31:20Z",
       "related": [],
       "related_count": 1,
-      "score": 16.68
+      "score": 13.68
     },
     {
       "id": "848ddb3cd41060dfcc",
@@ -2226,7 +2604,7 @@
       "published": "2026-12-04T21:30:00Z",
       "related": [],
       "related_count": 1,
-      "score": 22.67
+      "score": 19.67
     },
     {
       "id": "f7276a9fb7bda62222",
@@ -2238,7 +2616,7 @@
       "published": "2026-12-04T21:28:07Z",
       "related": [],
       "related_count": 1,
-      "score": 16.66
+      "score": 13.66
     },
     {
       "id": "d282b89db48c41c02b",
@@ -2250,7 +2628,7 @@
       "published": "2026-12-04T21:24:04Z",
       "related": [],
       "related_count": 1,
-      "score": 20.64
+      "score": 17.64
     },
     {
       "id": "d762dd8e490442ca23",
@@ -2262,7 +2640,7 @@
       "published": "2026-12-04T21:14:42Z",
       "related": [],
       "related_count": 1,
-      "score": 16.59
+      "score": 13.59
     },
     {
       "id": "6abc1afb027bdbe864",
@@ -2274,7 +2652,7 @@
       "published": "2026-12-04T21:08:57Z",
       "related": [],
       "related_count": 1,
-      "score": 16.56
+      "score": 13.55
     },
     {
       "id": "a486ae595ce80a8523",
@@ -2286,7 +2664,7 @@
       "published": "2026-12-04T21:07:50Z",
       "related": [],
       "related_count": 1,
-      "score": 16.55
+      "score": 13.55
     },
     {
       "id": "f52f88ed2ac0b38805",
@@ -2298,7 +2676,7 @@
       "published": "2026-12-04T20:52:36Z",
       "related": [],
       "related_count": 1,
-      "score": 16.47
+      "score": 13.46
     },
     {
       "id": "35a0ad6143cddfc0bb",
@@ -2310,7 +2688,7 @@
       "published": "2026-12-04T20:51:32Z",
       "related": [],
       "related_count": 1,
-      "score": 15.46
+      "score": 12.46
     },
     {
       "id": "81a08b3aa5b0cf58ec",
@@ -2322,7 +2700,7 @@
       "published": "2026-12-04T20:51:29Z",
       "related": [],
       "related_count": 1,
-      "score": 17.46
+      "score": 14.46
     },
     {
       "id": "5ff290d3cb1735dc39",
@@ -2334,7 +2712,7 @@
       "published": "2026-12-04T20:03:12Z",
       "related": [],
       "related_count": 1,
-      "score": 16.19
+      "score": 13.19
     },
     {
       "id": "943cf6e8a42769a7d7",
@@ -2346,7 +2724,7 @@
       "published": "2026-12-04T19:44:58Z",
       "related": [],
       "related_count": 1,
-      "score": 18.09
+      "score": 15.09
     },
     {
       "id": "7db098097f1cb027d4",
@@ -2358,7 +2736,7 @@
       "published": "2026-12-04T19:37:56Z",
       "related": [],
       "related_count": 1,
-      "score": 16.05
+      "score": 13.05
     },
     {
       "id": "aa94be47a9d79525b6",
@@ -2370,7 +2748,7 @@
       "published": "2026-12-04T19:29:18Z",
       "related": [],
       "related_count": 1,
-      "score": 17.0
+      "score": 14.0
     },
     {
       "id": "478f97d83e04680ab2",
@@ -2382,7 +2760,7 @@
       "published": "2026-12-04T19:14:04Z",
       "related": [],
       "related_count": 1,
-      "score": 15.92
+      "score": 12.92
     },
     {
       "id": "688beb2074e304954b",
@@ -2394,7 +2772,7 @@
       "published": "2026-12-04T19:08:18Z",
       "related": [],
       "related_count": 1,
-      "score": 15.89
+      "score": 12.88
     },
     {
       "id": "e44969cd413a703be2",
@@ -2406,7 +2784,7 @@
       "published": "2026-12-04T19:02:19Z",
       "related": [],
       "related_count": 1,
-      "score": 15.85
+      "score": 12.85
     },
     {
       "id": "87e430d51e6fc98dfa",
@@ -2418,7 +2796,7 @@
       "published": "2026-12-04T18:49:14Z",
       "related": [],
       "related_count": 1,
-      "score": 15.78
+      "score": 12.78
     },
     {
       "id": "0c37e0d4b4a366f62e",
@@ -2430,7 +2808,7 @@
       "published": "2026-12-04T18:38:47Z",
       "related": [],
       "related_count": 1,
-      "score": 15.72
+      "score": 12.72
     },
     {
       "id": "269ea8afcabf38308c",
@@ -2442,7 +2820,7 @@
       "published": "2026-12-04T18:34:47Z",
       "related": [],
       "related_count": 1,
-      "score": 15.7
+      "score": 12.7
     },
     {
       "id": "87eaf36f79c0952938",
@@ -2454,7 +2832,7 @@
       "published": "2026-12-04T18:19:52Z",
       "related": [],
       "related_count": 1,
-      "score": 15.62
+      "score": 12.61
     },
     {
       "id": "3afa376b061d725628",
@@ -2466,7 +2844,7 @@
       "published": "2026-12-04T18:16:11Z",
       "related": [],
       "related_count": 1,
-      "score": 16.6
+      "score": 13.59
     },
     {
       "id": "b968cfafdd02fdefb9",
@@ -2478,7 +2856,7 @@
       "published": "2026-12-04T18:12:21Z",
       "related": [],
       "related_count": 1,
-      "score": 15.57
+      "score": 12.57
     },
     {
       "id": "0f0f74258f3be084f3",
@@ -2490,7 +2868,7 @@
       "published": "2026-12-04T18:11:59Z",
       "related": [],
       "related_count": 1,
-      "score": 16.57
+      "score": 13.57
     },
     {
       "id": "3091ce98f0611eac6f",
@@ -2502,7 +2880,7 @@
       "published": "2026-12-04T18:00:03Z",
       "related": [],
       "related_count": 1,
-      "score": 15.51
+      "score": 12.5
     },
     {
       "id": "1cf83c9a25d8865639",
@@ -2514,7 +2892,7 @@
       "published": "2026-12-04T17:38:35Z",
       "related": [],
       "related_count": 1,
-      "score": 15.39
+      "score": 12.39
     },
     {
       "id": "7c3df6661eee9bed60",
@@ -2526,7 +2904,7 @@
       "published": "2026-12-04T17:33:32Z",
       "related": [],
       "related_count": 1,
-      "score": 15.36
+      "score": 12.36
     },
     {
       "id": "c7b5cdb77d689d1f18",
@@ -2538,7 +2916,7 @@
       "published": "2026-12-04T17:31:09Z",
       "related": [],
       "related_count": 1,
-      "score": 16.35
+      "score": 13.34
     },
     {
       "id": "cf3030684a2cbefde2",
@@ -2550,7 +2928,7 @@
       "published": "2026-12-04T17:20:07Z",
       "related": [],
       "related_count": 1,
-      "score": 15.28
+      "score": 12.28
     },
     {
       "id": "9a0ebdd02305f63813",
@@ -2562,7 +2940,7 @@
       "published": "2026-12-04T17:17:58Z",
       "related": [],
       "related_count": 1,
-      "score": 15.27
+      "score": 12.27
     },
     {
       "id": "aa047f4046ca4464b5",
@@ -2574,7 +2952,7 @@
       "published": "2026-12-04T17:12:59Z",
       "related": [],
       "related_count": 1,
-      "score": 15.25
+      "score": 12.24
     },
     {
       "id": "03639ac1bce5a088ec",
@@ -2586,7 +2964,7 @@
       "published": "2026-12-04T17:12:27Z",
       "related": [],
       "related_count": 1,
-      "score": 16.24
+      "score": 13.24
     },
     {
       "id": "6526570f6852aef6bb",
@@ -2598,7 +2976,7 @@
       "published": "2026-12-04T17:11:00Z",
       "related": [],
       "related_count": 1,
-      "score": 15.23
+      "score": 12.23
     },
     {
       "id": "ff8f37538766c77f1e",
@@ -2610,7 +2988,7 @@
       "published": "2026-12-04T16:52:39Z",
       "related": [],
       "related_count": 1,
-      "score": 15.13
+      "score": 12.13
     },
     {
       "id": "e73a697faf5ff9be15",
@@ -2622,7 +3000,7 @@
       "published": "2026-12-04T16:45:03Z",
       "related": [],
       "related_count": 1,
-      "score": 16.09
+      "score": 13.09
     },
     {
       "id": "91b118b163672b3ce4",
@@ -2634,7 +3012,7 @@
       "published": "2026-12-04T16:07:39Z",
       "related": [],
       "related_count": 1,
-      "score": 14.88
+      "score": 11.88
     },
     {
       "id": "f32d072d26eea41a62",
@@ -2646,7 +3024,7 @@
       "published": "2026-12-04T16:00:32Z",
       "related": [],
       "related_count": 1,
-      "score": 14.84
+      "score": 11.84
     },
     {
       "id": "29451d1ba2eefc68b9",
@@ -2658,7 +3036,7 @@
       "published": "2026-12-04T16:00:00Z",
       "related": [],
       "related_count": 1,
-      "score": 15.84
+      "score": 12.84
     },
     {
       "id": "9ad2965dd86e68c2ea",
@@ -2670,7 +3048,7 @@
       "published": "2026-12-04T15:52:20Z",
       "related": [],
       "related_count": 1,
-      "score": 15.8
+      "score": 12.8
     },
     {
       "id": "2a5be08a4b9578b70c",
@@ -2682,7 +3060,7 @@
       "published": "2026-12-04T15:31:24Z",
       "related": [],
       "related_count": 1,
-      "score": 15.68
+      "score": 12.68
     },
     {
       "id": "19065ebdfe937fc6f7",
@@ -2694,7 +3072,7 @@
       "published": "2026-12-04T15:19:13Z",
       "related": [],
       "related_count": 1,
-      "score": 15.61
+      "score": 12.61
     },
     {
       "id": "1feca78bd3eeb3ccd6",
@@ -2706,7 +3084,7 @@
       "published": "2026-12-04T15:04:53Z",
       "related": [],
       "related_count": 1,
-      "score": 14.53
+      "score": 11.53
     },
     {
       "id": "d8eb4de6bf25e5052a",
@@ -2718,7 +3096,7 @@
       "published": "2026-12-04T14:59:42Z",
       "related": [],
       "related_count": 1,
-      "score": 16.5
+      "score": 13.5
     },
     {
       "id": "63428756275a68b69c",
@@ -2730,7 +3108,7 @@
       "published": "2026-12-04T14:55:25Z",
       "related": [],
       "related_count": 1,
-      "score": 14.48
+      "score": 11.48
     },
     {
       "id": "ea4a7f75fca9dfb2ef",
@@ -2742,7 +3120,7 @@
       "published": "2026-12-04T14:52:51Z",
       "related": [],
       "related_count": 1,
-      "score": 14.47
+      "score": 11.46
     },
     {
       "id": "363a2b1de0ee311271",
@@ -2754,7 +3132,7 @@
       "published": "2026-12-04T14:46:45Z",
       "related": [],
       "related_count": 1,
-      "score": 14.43
+      "score": 11.43
     },
     {
       "id": "5778cdd3710b33cc07",
@@ -2766,7 +3144,7 @@
       "published": "2026-12-04T14:19:25Z",
       "related": [],
       "related_count": 1,
-      "score": 14.28
+      "score": 11.28
     },
     {
       "id": "c15ab6b83a00dbe148",
@@ -2778,7 +3156,7 @@
       "published": "2026-12-04T14:14:50Z",
       "related": [],
       "related_count": 1,
-      "score": 14.26
+      "score": 11.25
     },
     {
       "id": "605d590c7ff0af3d1d",
@@ -2790,7 +3168,7 @@
       "published": "2026-12-04T14:00:56Z",
       "related": [],
       "related_count": 1,
-      "score": 15.18
+      "score": 12.18
     },
     {
       "id": "1cf28224347955ad8d",
@@ -2802,7 +3180,7 @@
       "published": "2026-12-04T14:00:55Z",
       "related": [],
       "related_count": 1,
-      "score": 14.18
+      "score": 11.18
     },
     {
       "id": "e4239e93c8c1da1010",
@@ -2814,7 +3192,7 @@
       "published": "2026-12-04T13:58:13Z",
       "related": [],
       "related_count": 1,
-      "score": 14.16
+      "score": 11.16
     },
     {
       "id": "1cc346a2b59798d199",
@@ -2832,7 +3210,7 @@
         }
       ],
       "related_count": 2,
-      "score": 21.16
+      "score": 18.16
     },
     {
       "id": "4b890bc6ee8ee869eb",
@@ -2844,7 +3222,7 @@
       "published": "2026-12-04T13:56:21Z",
       "related": [],
       "related_count": 1,
-      "score": 15.15
+      "score": 12.15
     },
     {
       "id": "e99cf84203df3407f5",
@@ -2856,7 +3234,7 @@
       "published": "2026-12-04T13:55:17Z",
       "related": [],
       "related_count": 1,
-      "score": 14.15
+      "score": 11.14
     },
     {
       "id": "75ab6102f64f4d023a",
@@ -2868,7 +3246,7 @@
       "published": "2026-12-04T13:55:00Z",
       "related": [],
       "related_count": 1,
-      "score": 15.15
+      "score": 12.14
     },
     {
       "id": "4377bfe24421d40092",
@@ -2880,7 +3258,7 @@
       "published": "2026-12-04T13:52:29Z",
       "related": [],
       "related_count": 1,
-      "score": 14.13
+      "score": 11.13
     },
     {
       "id": "26946fb20138b49933",
@@ -2892,7 +3270,7 @@
       "published": "2026-12-04T13:41:07Z",
       "related": [],
       "related_count": 1,
-      "score": 14.07
+      "score": 11.07
     },
     {
       "id": "ad21cf6cf6321154ab",
@@ -2904,7 +3282,7 @@
       "published": "2026-12-04T13:39:52Z",
       "related": [],
       "related_count": 1,
-      "score": 13.06
+      "score": 10.06
     },
     {
       "id": "0a16a9605664d76388",
@@ -2916,7 +3294,7 @@
       "published": "2026-12-04T13:37:02Z",
       "related": [],
       "related_count": 1,
-      "score": 14.05
+      "score": 11.04
     },
     {
       "id": "018a68845ab23eb942",
@@ -2928,7 +3306,7 @@
       "published": "2026-12-04T13:33:01Z",
       "related": [],
       "related_count": 1,
-      "score": 14.02
+      "score": 11.02
     },
     {
       "id": "6b2974b9e442d256aa",
@@ -2940,7 +3318,7 @@
       "published": "2026-12-04T13:26:00Z",
       "related": [],
       "related_count": 1,
-      "score": 14.98
+      "score": 11.98
     },
     {
       "id": "a05d0f505f80caaabc",
@@ -2952,7 +3330,7 @@
       "published": "2026-12-04T13:25:50Z",
       "related": [],
       "related_count": 1,
-      "score": 13.98
+      "score": 10.98
     },
     {
       "id": "c90349fd4b9efe251b",
@@ -2964,7 +3342,7 @@
       "published": "2026-12-04T13:25:44Z",
       "related": [],
       "related_count": 1,
-      "score": 17.98
+      "score": 14.98
     },
     {
       "id": "9021ead5597cb86d19",
@@ -2976,7 +3354,7 @@
       "published": "2026-12-04T13:17:00Z",
       "related": [],
       "related_count": 1,
-      "score": 13.93
+      "score": 10.93
     },
     {
       "id": "8807508b89aa34e98f",
@@ -2988,7 +3366,7 @@
       "published": "2026-12-04T13:06:12Z",
       "related": [],
       "related_count": 1,
-      "score": 13.87
+      "score": 10.87
     },
     {
       "id": "c48444722cc426b9c7",
@@ -3000,7 +3378,7 @@
       "published": "2026-12-04T13:00:53Z",
       "related": [],
       "related_count": 1,
-      "score": 14.84
+      "score": 11.84
     },
     {
       "id": "257293c8eb9b01d9be",
@@ -3012,7 +3390,7 @@
       "published": "2026-12-04T12:48:12Z",
       "related": [],
       "related_count": 1,
-      "score": 13.77
+      "score": 10.77
     },
     {
       "id": "d8a7ad710655c1b677",
@@ -3024,7 +3402,7 @@
       "published": "2026-12-04T12:45:49Z",
       "related": [],
       "related_count": 1,
-      "score": 13.76
+      "score": 10.76
     },
     {
       "id": "e6c2baedefe9fc46b8",
@@ -3036,7 +3414,7 @@
       "published": "2026-12-04T12:41:08Z",
       "related": [],
       "related_count": 1,
-      "score": 13.73
+      "score": 10.73
     },
     {
       "id": "0d13981ae1a080666b",
@@ -3048,7 +3426,7 @@
       "published": "2026-12-04T12:37:44Z",
       "related": [],
       "related_count": 1,
-      "score": 14.72
+      "score": 11.71
     },
     {
       "id": "d5bdfca8a26dd024d6",
@@ -3060,7 +3438,7 @@
       "published": "2026-12-04T12:33:32Z",
       "related": [],
       "related_count": 1,
-      "score": 13.69
+      "score": 10.69
     },
     {
       "id": "4d0c2b4a31796e55d7",
@@ -3072,7 +3450,7 @@
       "published": "2026-12-04T12:26:31Z",
       "related": [],
       "related_count": 1,
-      "score": 13.65
+      "score": 10.65
     },
     {
       "id": "12852ea42d8171fdad",
@@ -3090,7 +3468,7 @@
         }
       ],
       "related_count": 2,
-      "score": 16.64
+      "score": 13.64
     },
     {
       "id": "121335d0b050fd249c",
@@ -3102,7 +3480,7 @@
       "published": "2026-12-04T12:21:01Z",
       "related": [],
       "related_count": 1,
-      "score": 17.62
+      "score": 14.62
     },
     {
       "id": "76383dfdb8d01b8b26",
@@ -3114,7 +3492,7 @@
       "published": "2026-12-04T12:17:21Z",
       "related": [],
       "related_count": 1,
-      "score": 19.6
+      "score": 16.6
     },
     {
       "id": "10caf8a207db5628dd",
@@ -3126,7 +3504,7 @@
       "published": "2026-12-04T12:08:21Z",
       "related": [],
       "related_count": 1,
-      "score": 14.55
+      "score": 11.55
     },
     {
       "id": "d58aefb020cd048e52",
@@ -3138,7 +3516,7 @@
       "published": "2026-12-04T12:01:26Z",
       "related": [],
       "related_count": 1,
-      "score": 12.51
+      "score": 9.51
     },
     {
       "id": "7cc7f2c8992a6eea1f",
@@ -3150,7 +3528,7 @@
       "published": "2026-12-04T11:47:02Z",
       "related": [],
       "related_count": 1,
-      "score": 12.43
+      "score": 9.43
     },
     {
       "id": "fa208873c56756964b",
@@ -3162,7 +3540,7 @@
       "published": "2026-12-04T11:44:26Z",
       "related": [],
       "related_count": 1,
-      "score": 14.42
+      "score": 11.42
     },
     {
       "id": "e8c6f917e0783e1431",
@@ -3174,7 +3552,7 @@
       "published": "2026-12-04T11:21:06Z",
       "related": [],
       "related_count": 1,
-      "score": 14.29
+      "score": 11.29
     },
     {
       "id": "a0253a39c01a84cdf8",
@@ -3186,7 +3564,7 @@
       "published": "2026-12-04T11:19:09Z",
       "related": [],
       "related_count": 1,
-      "score": 14.28
+      "score": 11.28
     },
     {
       "id": "7e1091a8044f66d251",
@@ -3198,7 +3576,7 @@
       "published": "2026-12-04T11:00:42Z",
       "related": [],
       "related_count": 1,
-      "score": 14.18
+      "score": 11.17
     },
     {
       "id": "818ffee6f6daa8301e",
@@ -3210,7 +3588,7 @@
       "published": "2026-12-04T11:00:42Z",
       "related": [],
       "related_count": 1,
-      "score": 17.18
+      "score": 14.17
     },
     {
       "id": "b35772876f153c37d7",
@@ -3222,7 +3600,7 @@
       "published": "2026-12-04T10:56:47Z",
       "related": [],
       "related_count": 1,
-      "score": 14.16
+      "score": 11.15
     },
     {
       "id": "830ac6c2242e9a74c9",
@@ -3234,7 +3612,7 @@
       "published": "2026-12-04T10:09:32Z",
       "related": [],
       "related_count": 1,
-      "score": 12.89
+      "score": 9.89
     },
     {
       "id": "383f73df249d92e67f",
@@ -3246,7 +3624,7 @@
       "published": "2026-12-04T10:00:42Z",
       "related": [],
       "related_count": 1,
-      "score": 16.84
+      "score": 13.84
     },
     {
       "id": "775b9000fa87e6fd1f",
@@ -3258,7 +3636,7 @@
       "published": "2026-12-04T09:59:28Z",
       "related": [],
       "related_count": 1,
-      "score": 12.84
+      "score": 9.83
     },
     {
       "id": "be994aad9edf7d0f2a",
@@ -3270,7 +3648,7 @@
       "published": "2026-12-04T09:46:44Z",
       "related": [],
       "related_count": 1,
-      "score": 13.77
+      "score": 10.76
     },
     {
       "id": "2ac5b13941c0f9ca5e",
@@ -3282,7 +3660,7 @@
       "published": "2026-12-04T09:32:55Z",
       "related": [],
       "related_count": 1,
-      "score": 12.69
+      "score": 9.69
     },
     {
       "id": "ad07c47a756bcae31e",
@@ -3294,7 +3672,7 @@
       "published": "2026-12-04T09:12:47Z",
       "related": [],
       "related_count": 1,
-      "score": 13.58
+      "score": 10.58
     },
     {
       "id": "8bd5daf4dab2b5d733",
@@ -3306,7 +3684,7 @@
       "published": "2026-12-04T07:59:53Z",
       "related": [],
       "related_count": 1,
-      "score": 12.17
+      "score": 9.17
     },
     {
       "id": "0845ec2b9add3f784e",
@@ -3318,7 +3696,7 @@
       "published": "2026-12-04T07:19:31Z",
       "related": [],
       "related_count": 1,
-      "score": 11.95
+      "score": 8.95
     },
     {
       "id": "a57eab87d27bf78508",
@@ -3330,7 +3708,7 @@
       "published": "2026-12-04T07:08:07Z",
       "related": [],
       "related_count": 1,
-      "score": 11.88
+      "score": 8.88
     },
     {
       "id": "9d7070d23e149b3e59",
@@ -3342,7 +3720,7 @@
       "published": "2026-12-04T07:00:39Z",
       "related": [],
       "related_count": 1,
-      "score": 12.84
+      "score": 9.84
     },
     {
       "id": "f23baae76664189a97",
@@ -3354,7 +3732,7 @@
       "published": "2026-12-04T07:00:39Z",
       "related": [],
       "related_count": 1,
-      "score": 11.84
+      "score": 8.84
     },
     {
       "id": "399711a572139513e1",
@@ -3366,7 +3744,7 @@
       "published": "2026-12-04T07:00:38Z",
       "related": [],
       "related_count": 1,
-      "score": 15.84
+      "score": 12.84
     },
     {
       "id": "3b78a43c2a652f3890",
@@ -3378,7 +3756,7 @@
       "published": "2026-12-04T07:00:38Z",
       "related": [],
       "related_count": 1,
-      "score": 12.84
+      "score": 9.84
     },
     {
       "id": "80a4e1ae2a43d75b39",
@@ -3390,7 +3768,7 @@
       "published": "2026-12-04T07:00:38Z",
       "related": [],
       "related_count": 1,
-      "score": 11.84
+      "score": 8.84
     },
     {
       "id": "d2ff65a6ca4ba39b94",
@@ -3402,7 +3780,7 @@
       "published": "2026-12-04T07:00:37Z",
       "related": [],
       "related_count": 1,
-      "score": 12.84
+      "score": 9.84
     },
     {
       "id": "1864333339f680ed9e",
@@ -3414,7 +3792,7 @@
       "published": "2026-12-04T06:26:00Z",
       "related": [],
       "related_count": 1,
-      "score": 12.65
+      "score": 9.65
     },
     {
       "id": "33d464c56aa14c3773",
@@ -3426,7 +3804,7 @@
       "published": "2026-12-04T06:03:37Z",
       "related": [],
       "related_count": 1,
-      "score": 21.53
+      "score": 18.52
     },
     {
       "id": "c8b7845bb729ce129a",
@@ -3438,7 +3816,7 @@
       "published": "2026-12-04T06:00:37Z",
       "related": [],
       "related_count": 1,
-      "score": 11.51
+      "score": 8.51
     },
     {
       "id": "bf83664f7441cebc7e",
@@ -3450,7 +3828,7 @@
       "published": "2026-12-04T05:42:14Z",
       "related": [],
       "related_count": 1,
-      "score": 11.41
+      "score": 8.41
     },
     {
       "id": "efacfe608234d0d9de",
@@ -3462,7 +3840,7 @@
       "published": "2026-12-04T05:24:48Z",
       "related": [],
       "related_count": 1,
-      "score": 11.31
+      "score": 8.31
     },
     {
       "id": "e4ab40554cd1a59def",
@@ -3474,7 +3852,7 @@
       "published": "2026-12-04T05:24:32Z",
       "related": [],
       "related_count": 1,
-      "score": 11.31
+      "score": 8.31
     },
     {
       "id": "732e3445eff6b3b912",
@@ -3486,7 +3864,7 @@
       "published": "2026-12-04T05:10:30Z",
       "related": [],
       "related_count": 1,
-      "score": 11.23
+      "score": 8.23
     },
     {
       "id": "19cdc0a6aa67d6494e",
@@ -3498,7 +3876,7 @@
       "published": "2026-12-04T05:00:37Z",
       "related": [],
       "related_count": 1,
-      "score": 11.18
+      "score": 8.17
     },
     {
       "id": "13ecf569ed29365d46",
@@ -3510,7 +3888,7 @@
       "published": "2026-12-04T05:00:37Z",
       "related": [],
       "related_count": 1,
-      "score": 11.18
+      "score": 8.17
     },
     {
       "id": "96f01f49a08c7a82ef",
@@ -3522,7 +3900,7 @@
       "published": "2026-12-04T05:00:37Z",
       "related": [],
       "related_count": 1,
-      "score": 11.18
+      "score": 8.17
     },
     {
       "id": "e878064399c979c8c6",
@@ -3534,7 +3912,7 @@
       "published": "2026-12-04T05:00:36Z",
       "related": [],
       "related_count": 1,
-      "score": 12.18
+      "score": 9.17
     },
     {
       "id": "3c3637177212e2c31d",
@@ -3546,7 +3924,7 @@
       "published": "2026-12-04T04:22:31Z",
       "related": [],
       "related_count": 1,
-      "score": 10.96
+      "score": 7.96
     },
     {
       "id": "6b27057867b4985e80",
@@ -3558,7 +3936,7 @@
       "published": "2026-12-04T04:11:09Z",
       "related": [],
       "related_count": 1,
-      "score": 10.9
+      "score": 7.9
     },
     {
       "id": "f857cd55178bf74091",
@@ -3570,7 +3948,7 @@
       "published": "2026-12-04T03:04:00Z",
       "related": [],
       "related_count": 1,
-      "score": 12.53
+      "score": 9.53
     },
     {
       "id": "135211f3e7b9daac49",
@@ -3582,7 +3960,7 @@
       "published": "2026-12-04T02:13:48Z",
       "related": [],
       "related_count": 1,
-      "score": 9.25
+      "score": 6.25
     },
     {
       "id": "334c62309e3e206cc9",
@@ -3594,7 +3972,7 @@
       "published": "2026-12-04T01:51:56Z",
       "related": [],
       "related_count": 1,
-      "score": 11.13
+      "score": 8.13
     },
     {
       "id": "b7ce6f126a65e34d8d",
@@ -3606,7 +3984,7 @@
       "published": "2026-12-04T01:49:17Z",
       "related": [],
       "related_count": 1,
-      "score": 11.11
+      "score": 8.11
     },
     {
       "id": "1228ee4ce4a3641627",
@@ -3618,7 +3996,7 @@
       "published": "2026-12-04T01:41:18Z",
       "related": [],
       "related_count": 1,
-      "score": 10.07
+      "score": 7.07
     },
     {
       "id": "f97247dd9529f84546",
@@ -3630,7 +4008,7 @@
       "published": "2026-12-04T01:01:08Z",
       "related": [],
       "related_count": 1,
-      "score": 13.85
+      "score": 10.84
     },
     {
       "id": "5274b90ea32b6fcd06",
@@ -3642,7 +4020,7 @@
       "published": "2026-12-04T00:52:57Z",
       "related": [],
       "related_count": 1,
-      "score": 9.8
+      "score": 6.8
     },
     {
       "id": "df9df5ad55033cadc6",
@@ -3654,7 +4032,7 @@
       "published": "2026-12-04T00:19:25Z",
       "related": [],
       "related_count": 1,
-      "score": 9.61
+      "score": 6.61
     },
     {
       "id": "2532b7e1a9cc02de23",
@@ -3666,7 +4044,7 @@
       "published": "2026-12-04T00:14:54Z",
       "related": [],
       "related_count": 1,
-      "score": 10.59
+      "score": 7.59
     },
     {
       "id": "b96f82d3232091d547",
@@ -3678,7 +4056,7 @@
       "published": "2026-12-04T00:09:49Z",
       "related": [],
       "related_count": 1,
-      "score": 10.56
+      "score": 7.56
     },
     {
       "id": "620fab1152c95b4989",
@@ -3690,7 +4068,7 @@
       "published": "2026-12-04T00:00:03Z",
       "related": [],
       "related_count": 1,
-      "score": 9.51
+      "score": 6.5
     },
     {
       "id": "3632afcb10818fbdaa",
@@ -3702,7 +4080,7 @@
       "published": "2026-12-03T23:53:46Z",
       "related": [],
       "related_count": 1,
-      "score": 9.47
+      "score": 6.47
     },
     {
       "id": "4ab3ebe7c954ced937",
@@ -3714,7 +4092,7 @@
       "published": "2026-12-03T23:43:50Z",
       "related": [],
       "related_count": 1,
-      "score": 9.42
+      "score": 6.41
     },
     {
       "id": "869c1ac1717e339d5e",
@@ -3726,7 +4104,7 @@
       "published": "2026-12-03T23:23:21Z",
       "related": [],
       "related_count": 1,
-      "score": 10.3
+      "score": 7.3
     },
     {
       "id": "f741b8b49291491bc3",
@@ -3738,7 +4116,7 @@
       "published": "2026-12-03T23:15:43Z",
       "related": [],
       "related_count": 1,
-      "score": 10.26
+      "score": 7.26
     },
     {
       "id": "d3337815d887300114",
@@ -3750,7 +4128,7 @@
       "published": "2026-12-03T23:15:32Z",
       "related": [],
       "related_count": 1,
-      "score": 9.26
+      "score": 6.26
     },
     {
       "id": "2f2a89f732e7e5cfc4",
@@ -3762,7 +4140,7 @@
       "published": "2026-12-03T23:12:17Z",
       "related": [],
       "related_count": 1,
-      "score": 9.24
+      "score": 6.24
     },
     {
       "id": "c678f721779e92b3b3",
@@ -3774,7 +4152,7 @@
       "published": "2026-12-03T23:08:47Z",
       "related": [],
       "related_count": 1,
-      "score": 11.22
+      "score": 8.22
     },
     {
       "id": "119d60b73826418a0d",
@@ -3786,7 +4164,7 @@
       "published": "2026-12-03T23:00:11Z",
       "related": [],
       "related_count": 1,
-      "score": 9.17
+      "score": 6.17
     },
     {
       "id": "b747d5627043c9b8b7",
@@ -3798,7 +4176,7 @@
       "published": "2026-12-03T22:59:13Z",
       "related": [],
       "related_count": 1,
-      "score": 9.17
+      "score": 6.17
     },
     {
       "id": "50d00fa6167db3b9bb",
@@ -3810,7 +4188,7 @@
       "published": "2026-12-03T22:58:59Z",
       "related": [],
       "related_count": 1,
-      "score": 9.17
+      "score": 6.17
     },
     {
       "id": "e30cad9e024c6e7848",
@@ -3822,7 +4200,7 @@
       "published": "2026-12-03T22:57:43Z",
       "related": [],
       "related_count": 1,
-      "score": 9.16
+      "score": 6.16
     },
     {
       "id": "7067e9a513a0811fa8",
@@ -3834,7 +4212,7 @@
       "published": "2026-12-03T22:54:10Z",
       "related": [],
       "related_count": 1,
-      "score": 9.14
+      "score": 6.14
     },
     {
       "id": "1f0fccc1a62e7be44d",
@@ -3846,7 +4224,7 @@
       "published": "2026-12-03T22:35:21Z",
       "related": [],
       "related_count": 1,
-      "score": 9.04
+      "score": 6.03
     },
     {
       "id": "a74114922c74c8c2be",
@@ -3858,7 +4236,7 @@
       "published": "2026-12-03T22:27:45Z",
       "related": [],
       "related_count": 1,
-      "score": 8.99
+      "score": 6
     },
     {
       "id": "4a8252492125849f37",
@@ -3870,7 +4248,7 @@
       "published": "2026-12-03T22:21:29Z",
       "related": [],
       "related_count": 1,
-      "score": 8.96
+      "score": 6
     },
     {
       "id": "db5dd576729b2272ac",
@@ -3882,7 +4260,7 @@
       "published": "2026-12-03T22:08:09Z",
       "related": [],
       "related_count": 1,
-      "score": 7.88
+      "score": 5
     },
     {
       "id": "3dca2f9c3fa4d85542",
@@ -3894,7 +4272,7 @@
       "published": "2026-12-03T21:55:57Z",
       "related": [],
       "related_count": 1,
-      "score": 9.82
+      "score": 7
     },
     {
       "id": "bac290f2f3a2565623",
@@ -3906,7 +4284,7 @@
       "published": "2026-12-03T21:54:11Z",
       "related": [],
       "related_count": 1,
-      "score": 9.81
+      "score": 7
     },
     {
       "id": "fe34bb85a5d1f57af2",
@@ -3918,7 +4296,7 @@
       "published": "2026-12-03T21:48:58Z",
       "related": [],
       "related_count": 1,
-      "score": 7.78
+      "score": 5
     },
     {
       "id": "c1c2630173c3ec4cce",
@@ -3930,7 +4308,7 @@
       "published": "2026-12-03T21:40:08Z",
       "related": [],
       "related_count": 1,
-      "score": 8.73
+      "score": 6
     },
     {
       "id": "a1ae60ef7cff572139",
@@ -3942,7 +4320,7 @@
       "published": "2026-12-03T21:37:14Z",
       "related": [],
       "related_count": 1,
-      "score": 7.71
+      "score": 5
     },
     {
       "id": "9c25f3139aa1bf87a6",
@@ -3954,7 +4332,7 @@
       "published": "2026-12-03T21:29:18Z",
       "related": [],
       "related_count": 1,
-      "score": 9.67
+      "score": 7
     },
     {
       "id": "09b1b923183948bd1a",
@@ -3966,7 +4344,7 @@
       "published": "2026-12-03T21:28:46Z",
       "related": [],
       "related_count": 1,
-      "score": 9.67
+      "score": 7
     },
     {
       "id": "47b2e7c7b9edbf1c26",
@@ -3978,7 +4356,7 @@
       "published": "2026-12-03T21:28:10Z",
       "related": [],
       "related_count": 1,
-      "score": 14.66
+      "score": 12
     },
     {
       "id": "5d7c45b2f6a0f32b01",
@@ -3990,7 +4368,7 @@
       "published": "2026-12-03T21:07:48Z",
       "related": [],
       "related_count": 1,
-      "score": 9.55
+      "score": 7
     },
     {
       "id": "8b305aa21b3d076602",
@@ -4002,7 +4380,7 @@
       "published": "2026-12-03T20:55:47Z",
       "related": [],
       "related_count": 1,
-      "score": 8.48
+      "score": 6
     },
     {
       "id": "3359ad77069aa87f76",
@@ -4014,7 +4392,7 @@
       "published": "2026-12-03T20:12:48Z",
       "related": [],
       "related_count": 1,
-      "score": 8.24
+      "score": 6
     },
     {
       "id": "a7ddd9278cf7c9b1ce",
@@ -4026,7 +4404,7 @@
       "published": "2026-12-03T20:11:59Z",
       "related": [],
       "related_count": 1,
-      "score": 8.24
+      "score": 6
     },
     {
       "id": "a38c9d3324cf4faa85",
@@ -4038,7 +4416,7 @@
       "published": "2026-12-03T20:07:38Z",
       "related": [],
       "related_count": 1,
-      "score": 8.22
+      "score": 6
     },
     {
       "id": "8bfb2af8c68ea12763",
@@ -4050,7 +4428,7 @@
       "published": "2026-12-03T20:06:58Z",
       "related": [],
       "related_count": 1,
-      "score": 8.21
+      "score": 6
     },
     {
       "id": "15cccc97a0d4377454",
@@ -4062,7 +4440,7 @@
       "published": "2026-12-03T20:00:46Z",
       "related": [],
       "related_count": 1,
-      "score": 12.18
+      "score": 10
     },
     {
       "id": "24fcf061efc404db52",
@@ -4074,7 +4452,7 @@
       "published": "2026-12-03T19:55:57Z",
       "related": [],
       "related_count": 1,
-      "score": 7.15
+      "score": 5
     },
     {
       "id": "9835e4db8b444087e9",
@@ -4086,7 +4464,7 @@
       "published": "2026-12-03T19:32:26Z",
       "related": [],
       "related_count": 1,
-      "score": 7.02
+      "score": 5
     },
     {
       "id": "9969f2c8a3501e6a7d",
@@ -4098,7 +4476,7 @@
       "published": "2026-12-03T19:22:03Z",
       "related": [],
       "related_count": 1,
-      "score": 7.96
+      "score": 6
     },
     {
       "id": "42943b56d9d8e2ece9",
@@ -4110,7 +4488,7 @@
       "published": "2026-12-03T19:19:47Z",
       "related": [],
       "related_count": 1,
-      "score": 7.95
+      "score": 6
     },
     {
       "id": "bade12303f8810d5ab",
@@ -4122,7 +4500,7 @@
       "published": "2026-12-03T19:15:52Z",
       "related": [],
       "related_count": 1,
-      "score": 7.93
+      "score": 6
     },
     {
       "id": "d6b63044ba52540994",
@@ -4134,7 +4512,7 @@
       "published": "2026-12-03T19:10:57Z",
       "related": [],
       "related_count": 1,
-      "score": 7.9
+      "score": 6
     },
     {
       "id": "a3eb2ba606f2949aad",
@@ -4146,7 +4524,7 @@
       "published": "2026-12-03T19:07:34Z",
       "related": [],
       "related_count": 1,
-      "score": 8.88
+      "score": 7
     },
     {
       "id": "33ae7769079407ab0c",
@@ -4158,7 +4536,7 @@
       "published": "2026-12-03T18:53:03Z",
       "related": [],
       "related_count": 1,
-      "score": 7.8
+      "score": 6
     },
     {
       "id": "db326a9f842befaf04",
@@ -4170,7 +4548,7 @@
       "published": "2026-12-03T18:50:25Z",
       "related": [],
       "related_count": 1,
-      "score": 7.79
+      "score": 6
     },
     {
       "id": "15708259fff02aea2d",
@@ -4182,7 +4560,7 @@
       "published": "2026-12-03T18:48:17Z",
       "related": [],
       "related_count": 1,
-      "score": 7.77
+      "score": 6
     },
     {
       "id": "d271b6694f95790b90",
@@ -4194,7 +4572,7 @@
       "published": "2026-12-03T18:33:23Z",
       "related": [],
       "related_count": 1,
-      "score": 7.69
+      "score": 6
     },
     {
       "id": "8b74f3a2ef5b8eddf7",
@@ -4206,7 +4584,7 @@
       "published": "2026-12-03T18:02:08Z",
       "related": [],
       "related_count": 1,
-      "score": 7.52
+      "score": 6
     },
     {
       "id": "2370e454cef9daac5a",
@@ -4218,7 +4596,7 @@
       "published": "2026-12-03T18:01:31Z",
       "related": [],
       "related_count": 1,
-      "score": 7.51
+      "score": 6
     },
     {
       "id": "fb74f292daf7ef043d",
@@ -4230,7 +4608,7 @@
       "published": "2026-12-03T18:00:36Z",
       "related": [],
       "related_count": 1,
-      "score": 8.51
+      "score": 7
     },
     {
       "id": "f5f6f9d9ae1ac8b9ea",
@@ -4242,7 +4620,7 @@
       "published": "2026-12-03T17:49:22Z",
       "related": [],
       "related_count": 1,
-      "score": 8.45
+      "score": 7
     },
     {
       "id": "62576a4a32a218b720",
@@ -4254,7 +4632,7 @@
       "published": "2026-12-03T17:38:54Z",
       "related": [],
       "related_count": 1,
-      "score": 8.39
+      "score": 7
     },
     {
       "id": "e7ef337f00eff939da",
@@ -4266,7 +4644,7 @@
       "published": "2026-12-03T17:27:47Z",
       "related": [],
       "related_count": 1,
-      "score": 7.33
+      "score": 6
     },
     {
       "id": "13080e53cc367ec91d",
@@ -4278,7 +4656,7 @@
       "published": "2026-12-03T17:17:29Z",
       "related": [],
       "related_count": 1,
-      "score": 7.27
+      "score": 6
     },
     {
       "id": "63cb328eaaf38836d4",
@@ -4290,7 +4668,7 @@
       "published": "2026-12-03T17:12:30Z",
       "related": [],
       "related_count": 1,
-      "score": 9.24
+      "score": 8
     },
     {
       "id": "3fb61ea160ca9a224d",
@@ -4302,7 +4680,7 @@
       "published": "2026-12-03T17:00:20Z",
       "related": [],
       "related_count": 1,
-      "score": 8.17
+      "score": 7
     },
     {
       "id": "d09c7cf188644500bf",
@@ -4314,7 +4692,7 @@
       "published": "2026-12-03T16:52:27Z",
       "related": [],
       "related_count": 1,
-      "score": 11.13
+      "score": 10
     },
     {
       "id": "6f0448a5d8aa614a39",
@@ -4326,7 +4704,7 @@
       "published": "2026-12-03T16:46:35Z",
       "related": [],
       "related_count": 1,
-      "score": 7.1
+      "score": 6
     },
     {
       "id": "51afa269a5172bbae9",
@@ -4338,7 +4716,7 @@
       "published": "2026-12-03T16:44:25Z",
       "related": [],
       "related_count": 1,
-      "score": 7.09
+      "score": 6
     },
     {
       "id": "8112bd69d694050f53",
@@ -4350,7 +4728,7 @@
       "published": "2026-12-03T16:35:58Z",
       "related": [],
       "related_count": 1,
-      "score": 8.04
+      "score": 7
     },
     {
       "id": "4f60a9a582e0000d51",
@@ -4362,7 +4740,7 @@
       "published": "2026-12-03T16:26:47Z",
       "related": [],
       "related_count": 1,
-      "score": 6.99
+      "score": 6
     },
     {
       "id": "b25d81617b7b24216f",
@@ -4374,7 +4752,7 @@
       "published": "2026-12-03T16:24:42Z",
       "related": [],
       "related_count": 1,
-      "score": 8.98
+      "score": 8
     },
     {
       "id": "810add4bb3ecf992af",
@@ -4386,7 +4764,7 @@
       "published": "2026-12-03T16:23:58Z",
       "related": [],
       "related_count": 1,
-      "score": 6.97
+      "score": 6
     },
     {
       "id": "9fc774c43036407866",
@@ -4398,7 +4776,7 @@
       "published": "2026-12-03T16:13:18Z",
       "related": [],
       "related_count": 1,
-      "score": 6.91
+      "score": 6
     },
     {
       "id": "1165492d9e230b8f34",
@@ -4410,7 +4788,7 @@
       "published": "2026-12-03T16:13:15Z",
       "related": [],
       "related_count": 1,
-      "score": 6.91
+      "score": 6
     },
     {
       "id": "c68d3d32f529f17cbd",
@@ -4422,7 +4800,7 @@
       "published": "2026-12-03T16:05:57Z",
       "related": [],
       "related_count": 1,
-      "score": 7.87
+      "score": 7
     },
     {
       "id": "b6d55b31450f8b025f",
@@ -4434,7 +4812,7 @@
       "published": "2026-12-03T16:03:07Z",
       "related": [],
       "related_count": 1,
-      "score": 8.86
+      "score": 8
     },
     {
       "id": "14ba7ccf70a7271efd",
@@ -4446,7 +4824,7 @@
       "published": "2026-12-03T15:39:50Z",
       "related": [],
       "related_count": 1,
-      "score": 6.73
+      "score": 6
     },
     {
       "id": "89b1003ce60f621b33",
@@ -4458,7 +4836,7 @@
       "published": "2026-12-03T15:39:28Z",
       "related": [],
       "related_count": 1,
-      "score": 7.73
+      "score": 7
     },
     {
       "id": "ecfbc4d7cfd49d087d",
@@ -4470,7 +4848,7 @@
       "published": "2026-12-03T15:37:09Z",
       "related": [],
       "related_count": 1,
-      "score": 6.71
+      "score": 6
     },
     {
       "id": "1efe203f7b56608995",
@@ -4482,7 +4860,7 @@
       "published": "2026-12-03T15:17:53Z",
       "related": [],
       "related_count": 1,
-      "score": 6.61
+      "score": 6
     },
     {
       "id": "0f60ce127cd0abcd3b",
@@ -4494,7 +4872,7 @@
       "published": "2026-12-03T15:00:11Z",
       "related": [],
       "related_count": 1,
-      "score": 10.51
+      "score": 10
     },
     {
       "id": "9abc34739aae18377a",
@@ -4506,7 +4884,7 @@
       "published": "2026-12-03T14:57:17Z",
       "related": [],
       "related_count": 1,
-      "score": 6.49
+      "score": 6
     },
     {
       "id": "1b4e35bb8f2592e945",
@@ -4518,7 +4896,7 @@
       "published": "2026-12-03T14:55:41Z",
       "related": [],
       "related_count": 1,
-      "score": 6.48
+      "score": 6
     },
     {
       "id": "659b41da71454d6e8c",
@@ -4530,7 +4908,7 @@
       "published": "2026-12-03T14:52:17Z",
       "related": [],
       "related_count": 1,
-      "score": 6.46
+      "score": 6
     },
     {
       "id": "5a4dc612e8da5bf283",
@@ -4542,7 +4920,7 @@
       "published": "2026-12-03T14:48:20Z",
       "related": [],
       "related_count": 1,
-      "score": 6.44
+      "score": 6
     },
     {
       "id": "ef4489c3ffe7b47806",
@@ -4554,7 +4932,7 @@
       "published": "2026-12-03T14:20:47Z",
       "related": [],
       "related_count": 1,
-      "score": 6.29
+      "score": 6
     },
     {
       "id": "ea052cef1c7a6bc44f",
@@ -4566,7 +4944,7 @@
       "published": "2026-12-03T13:58:20Z",
       "related": [],
       "related_count": 1,
-      "score": 6.16
+      "score": 6
     },
     {
       "id": "1805f4c7f4d04b5a76",
@@ -4578,7 +4956,7 @@
       "published": "2026-12-03T13:56:25Z",
       "related": [],
       "related_count": 1,
-      "score": 6.15
+      "score": 6
     },
     {
       "id": "5b300aa03b15f60019",
@@ -4590,7 +4968,7 @@
       "published": "2026-12-03T13:55:56Z",
       "related": [],
       "related_count": 1,
-      "score": 6.15
+      "score": 6
     },
     {
       "id": "95960fe3e7d096bc36",
@@ -4602,7 +4980,7 @@
       "published": "2026-12-03T13:51:18Z",
       "related": [],
       "related_count": 1,
-      "score": 6.12
+      "score": 6
     },
     {
       "id": "effeeeb0ed7a60bf42",
@@ -5695,395 +6073,23 @@
       "related": [],
       "related_count": 1,
       "score": 10
-    },
-    {
-      "id": "846e56af0a078b9b67",
-      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
-      "description": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelligence models had cracked an advanced for…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-      "category": "Technology",
-      "published": "2026-12-02T15:00:34Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "b5583b467ce9f2cb26",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "description": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T14:53:53Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "b36d8418c5fb24aa22",
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
-      "description": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "category": "Markets",
-      "published": "2026-12-02T14:48:03Z",
-      "related": [],
-      "related_count": 1,
-      "score": 7
-    },
-    {
-      "id": "0ede51e1d5a8419b2f",
-      "title": "Did Anthropic just break encryption? – podcast",
-      "description": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
-      "category": "Markets",
-      "published": "2026-12-02T14:18:23Z",
-      "related": [],
-      "related_count": 1,
-      "score": 7
-    },
-    {
-      "id": "b791944368ba31b696",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "description": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T13:50:57Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "01876d981f41d08944",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "description": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "category": "World",
-      "published": "2026-12-02T13:11:42Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "c0ae6792f5558e0dad",
-      "title": "Where will Warren Buffett's billions go?",
-      "description": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T13:11:25Z",
-      "related": [],
-      "related_count": 1,
-      "score": 10
-    },
-    {
-      "id": "634c4dd32e003ff86a",
-      "title": "Universal credit online platform available again after DWP hack",
-      "description": "Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack UK politics live – latest updates A key part of the UK’s benefits system is up and running again, six days afte…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
-      "category": "Markets",
-      "published": "2026-12-02T12:46:52Z",
-      "related": [],
-      "related_count": 1,
-      "score": 7
-    },
-    {
-      "id": "27ac4e537d92e81d72",
-      "title": "We finally got inside a datacentre. Here’s what’s happening – video",
-      "description": "John Harris and John Domokos go even deeper into the political war over datacentres. They spend time with the pressure group that wants to call time on the ever-growing number in Slough, Britain's datacentre capital – an…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/commentisfree/video/2026/dec/02/we-finally-got-inside-a-datacentre-heres-whats-happening-video",
-      "category": "Markets",
-      "published": "2026-12-02T12:22:57Z",
-      "related": [],
-      "related_count": 1,
-      "score": 7
-    },
-    {
-      "id": "b1d746eb87d2c21df6",
-      "title": "Why a campaign for children to pray at dawn is dividing Algeria",
-      "description": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T12:19:47Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "6bb7d811f8fd4fe154",
-      "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
-      "description": "Ukrainian American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-      "category": "Technology",
-      "published": "2026-12-02T12:06:01Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "fc7ff82f7e82f2cb24",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T11:26:40Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "6bf7bb9c1fa6912e28",
-      "title": "Investing world mourns the loss of Warren Buffett",
-      "description": "The legendary investor's market philosophy continues to influence traders worldwide.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
-      "category": "World",
-      "published": "2026-12-02T11:22:25Z",
-      "related": [],
-      "related_count": 1,
-      "score": 10
-    },
-    {
-      "id": "7598f6f1bcaefbfdbd",
-      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-      "description": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T11:20:30Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "3f980b19fbe681860a",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "description": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T11:10:28Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "60720e630a6db5d9a5",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T10:18:44Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "df8476b7c8ee15ca85",
-      "title": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
-      "description": "Firm’s shares tumble as it expects sales prices to be about 2% below previous forecasts amid weak housing market The London-focused housebuilder Berkeley has warned of an “exceptionally challenging” business environment…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes",
-      "category": "World",
-      "published": "2026-12-02T09:40:21Z",
-      "related": [],
-      "related_count": 1,
-      "score": 10
-    },
-    {
-      "id": "5782188ef92863c5bf",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "description": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T09:37:40Z",
-      "related": [],
-      "related_count": 1,
-      "score": 10
-    },
-    {
-      "id": "3596c7f873b400b7c5",
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "description": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T09:25:26Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "69c94be4f96a059352",
-      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-      "description": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-      "category": "World",
-      "published": "2026-12-02T09:18:21Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "2a2c6bacec419ef585",
-      "title": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
-      "description": "As BYD is banned from selling a ‘Defender clone’ in the EU, we look at vehicles that seemed to take inspiration from western models Tap the images, on mobile, to reveal the comparison The Chinese carmaker BYD boasts that…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
-      "category": "Markets",
-      "published": "2026-12-02T09:00:26Z",
-      "related": [],
-      "related_count": 1,
-      "score": 7
-    },
-    {
-      "id": "ef9b42aea6b11fa31d",
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "description": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "category": "Markets",
-      "published": "2026-12-02T08:28:24Z",
-      "related": [],
-      "related_count": 1,
-      "score": 7
-    },
-    {
-      "id": "5fe3d69e005235d01f",
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "description": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T08:23:26Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "5014841fd7702c4766",
-      "title": "MLB lockout begins after failure to agree deal",
-      "description": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T07:26:22Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "bdb7b4958c9b3767c9",
-      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "description": "The man said he targeted the woman so that he would receive the death penalty.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-      "category": "World",
-      "published": "2026-12-02T07:19:41Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "ddce1f4e759e9b4452",
-      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-      "description": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI ri…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-      "category": "Technology",
-      "published": "2026-12-02T07:00:26Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "48175bd283fabacf10",
-      "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
-      "description": "Exclusive: Developer’s plan for 14-storey block of flats poses ‘direct risk’ to production, says 100-year-old studio The production studio behind Star Wars, EastEnders and Strictly Come Dancing has said it faces closure…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
-      "category": "World",
-      "published": "2026-12-02T07:00:26Z",
-      "related": [],
-      "related_count": 1,
-      "score": 10
-    },
-    {
-      "id": "6d7dc3a9147490d6c9",
-      "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-      "description": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the s…",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-      "category": "World",
-      "published": "2026-12-02T07:00:25Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "d9e4332e97a241aa31",
-      "title": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europe. Isn’t it time we really hit back? | Simon Tisdall",
-      "description": "Sabotage and disinformation attributed to the Kremlin is sharply increasing. The best defence for democratic Europe is attack No one can say they weren’t warned. Britain’s spy chiefs, security agencies and military leade…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/02/russia-escalating-hybrid-warfare-europe-hit-back",
-      "category": "World",
-      "published": "2026-12-02T07:00:24Z",
-      "related": [],
-      "related_count": 1,
-      "score": 10
-    },
-    {
-      "id": "e5669327a5a5b5d900",
-      "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-      "description": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approach…",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-      "category": "World",
-      "published": "2026-12-02T06:28:52Z",
-      "related": [],
-      "related_count": 1,
-      "score": 6
-    },
-    {
-      "id": "0e5da44b5ffba37ee3",
-      "title": "Millions in Africa are still dying from HIV. Why? Because there is not enough profit in treating it | Owen Jones",
-      "description": "In the rich world, the virus stopped being a death sentence 30 years ago. But the pharma giants still influence decisions about who benefits from medical progress – and who doesn’t The virus killed 100 times as many peop…",
-      "source": "The Guardian Business",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/02/millions-africa-dying-hiv-not-enough-profit-treating-it",
-      "category": "Companies",
-      "published": "2026-12-02T06:00:24Z",
-      "related": [],
-      "related_count": 1,
-      "score": 5
     }
   ],
   "sources": [
     {
       "source": "BBC Business",
       "status": "ok",
-      "items": 35
+      "items": 31
     },
     {
       "source": "BBC World",
       "status": "ok",
-      "items": 37
+      "items": 34
     },
     {
       "source": "CNBC Markets",
       "status": "ok",
-      "items": 18
+      "items": 17
     },
     {
       "source": "CNBC Economy",
@@ -6098,7 +6104,7 @@
     {
       "source": "The Guardian Business",
       "status": "ok",
-      "items": 40
+      "items": 39
     },
     {
       "source": "The Guardian World",
@@ -6116,5 +6122,5 @@
       "items": 4
     }
   ],
-  "liveCount": 223
+  "liveCount": 214
 }
