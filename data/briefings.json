@@ -1,6 +1,21 @@
 {
   "briefings": [
     {
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T21:21:04.590493Z",
+      "storyIds": [
+        "c55af9b5512f179f2a",
+        "0fd39c26cbcbde3da2",
+        "b9ee7d47303d8c9ad6",
+        "de9632b26468f388b7",
+        "dc86fe5bf42f8721ea",
+        "7c409b99ad586b5d8b",
+        "7d6079054463c479df",
+        "4b0720b66ca654fdb2"
+      ],
+      "editorialNote": "Automatically ranked by recency, topic signals and source coverage. This is not an AI-verified editorial selection."
+    },
+    {
       "date": "2026-12-10",
       "generatedAt": "2026-12-11T04:19:48.850015Z",
       "storyIds": [
@@ -87,21 +102,6 @@
         "c57bcac4b4fe0ff899",
         "11fae52cccac4a268b",
         "46344971e5912a77b1"
-      ],
-      "editorialNote": "Automatically ranked by recency, topic signals and source coverage. This is not an AI-verified editorial selection."
-    },
-    {
-      "date": "2026-12-04",
-      "generatedAt": "2026-12-04T14:05:12.597003Z",
-      "storyIds": [
-        "33d464c56aa14c3773",
-        "76383dfdb8d01b8b26",
-        "ea5e42e45ef35586c3",
-        "f52f88ed2ac0b38805",
-        "c90349fd4b9efe251b",
-        "121335d0b050fd249c",
-        "be994aad9edf7d0f2a",
-        "e6c2baedefe9fc46b8"
       ],
       "editorialNote": "Automatically ranked by recency, topic signals and source coverage. This is not an AI-verified editorial selection."
     }
